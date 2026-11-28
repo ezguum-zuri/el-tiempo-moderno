@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-11-28T15:43:25+00:00",
+"updated": "2026-11-28T17:40:50+00:00",
 "warnings": [
 {
 "level": 2,
@@ -78,6 +78,22 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Valle del Tajo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-11-29T00:00:00+01:00",
+"expires": "2026-11-29T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha conquense",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-11-29T00:00:00+01:00",
+"expires": "2026-11-29T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Metropolitana y Henares",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-11-29T00:00:00+01:00",
 "expires": "2026-11-29T09:59:59+01:00"
