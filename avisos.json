@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-11-29T03:54:09+00:00",
+"updated": "2026-11-29T07:41:06+00:00",
 "warnings": [
 {
 "level": 2,
@@ -96,6 +96,14 @@
 "zone": "Metropolitana y Henares",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-11-29T00:00:00+01:00",
+"expires": "2026-11-29T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Litoral cántabro",
+"desc": "Precipitación acumulada en una hora: 20 mm. Se observan acumulaciones de 20mm/h al oeste de Santander. Se espera que continúe precipitando durante las próximas horas.",
+"onset": "2026-11-29T07:00:00+01:00",
 "expires": "2026-11-29T09:59:59+01:00"
 },
 {
