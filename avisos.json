@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-01T19:10:44+00:00",
+"updated": "2026-12-01T21:20:37+00:00",
 "warnings": [
 {
 "level": 2,
@@ -135,6 +135,14 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Tajo y Alagón",
 "desc": "Visibilidad: 200 m.",
+"onset": "2026-12-01T22:00:00+01:00",
+"expires": "2026-12-02T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
 "onset": "2026-12-01T22:00:00+01:00",
 "expires": "2026-12-02T11:59:59+01:00"
 },
