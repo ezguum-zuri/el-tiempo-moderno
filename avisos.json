@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-01T03:10:43+00:00",
+"updated": "2026-12-01T07:51:23+00:00",
 "warnings": [
 {
 "level": 2,
@@ -46,22 +46,6 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Sur, Vegas y Oeste",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T00:00:00+01:00",
-"expires": "2026-12-01T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Interior sur de Valencia",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T00:00:00+01:00",
-"expires": "2026-12-01T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Interior norte de Valencia",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-01T00:00:00+01:00",
 "expires": "2026-12-01T09:59:59+01:00"
@@ -169,6 +153,22 @@
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-01T00:00:00+01:00",
 "expires": "2026-12-01T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Interior norte de Valencia",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-01T08:00:00+01:00",
+"expires": "2026-12-01T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Interior sur de Valencia",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-01T08:00:00+01:00",
+"expires": "2026-12-01T08:59:59+01:00"
 },
 {
 "level": 2,
