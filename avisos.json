@@ -1,214 +1,78 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-02T08:56:10+00:00",
+"updated": "2026-12-02T11:14:50+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur, Vegas y Oeste",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha albaceteña",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Valle del Guadiana",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Hellín y Almansa",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha conquense",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha toledana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Tajo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "La Mancha de Ciudad Real",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Tajo y Alagón",
+"zone": "La Mancha toledana",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Tajo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Burgos",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-01T22:00:00+01:00",
-"expires": "2026-12-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha toledana",
-"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha de Ciudad Real",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Tajo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -216,31 +80,7 @@
 "zone": "Meseta de León",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -248,86 +88,14 @@
 "zone": "Meseta de Soria",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Burgos",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-02T23:59:59+01:00"
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Valladolid",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Tajo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha de Ciudad Real",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-03T00:00:00+01:00",
+"onset": "2026-12-02T22:00:00+01:00",
 "expires": "2026-12-03T11:59:59+01:00"
 },
 {
@@ -335,7 +103,7 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Segovia",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-03T00:00:00+01:00",
+"onset": "2026-12-02T22:00:00+01:00",
 "expires": "2026-12-03T11:59:59+01:00"
 },
 {
@@ -343,16 +111,336 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Zamora",
 "desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Ribera del Ebro de Zaragoza",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T00:00:00+01:00",
 "expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha toledana",
+"zone": "Depresión central de Barcelona",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T00:00:00+01:00",
 "expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha albaceteña",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha conquense",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Alcarria de Guadalajara",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur, Vegas y Oeste",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Alcarria conquense",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Hellín y Almansa",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Cantabria del Ebro",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T00:00:00+01:00",
+"expires": "2026-12-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Soria",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-03T20:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T22:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha toledana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T22:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T22:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Tajo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T22:00:00+01:00",
+"expires": "2026-12-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Soria",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Tajo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha toledana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-04T00:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
 }
 ]
 }
