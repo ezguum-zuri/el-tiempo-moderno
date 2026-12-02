@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-02T21:54:50+00:00",
+"updated": "2026-12-02T23:51:32+00:00",
 "warnings": [
 {
 "level": 2,
@@ -125,6 +125,14 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur, Vegas y Oeste",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-02T23:00:00+01:00",
+"expires": "2026-12-03T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Ribera del Ebro de Zaragoza",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T00:00:00+01:00",
@@ -174,14 +182,6 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Alcarria de Guadalajara",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-03T00:00:00+01:00",
-"expires": "2026-12-03T07:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur, Vegas y Oeste",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T00:00:00+01:00",
 "expires": "2026-12-03T07:59:59+01:00"
