@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-02T15:54:39+00:00",
+"updated": "2026-12-02T17:51:05+00:00",
 "warnings": [
 {
 "level": 2,
@@ -120,7 +120,7 @@
 "zone": "Tajo y Alagón",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-02T22:00:00+01:00",
-"expires": "2026-12-03T07:59:59+01:00"
+"expires": "2026-12-03T11:59:59+01:00"
 },
 {
 "level": 2,
