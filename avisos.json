@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-02T06:03:07+00:00",
+"updated": "2026-12-02T08:56:10+00:00",
 "warnings": [
 {
 "level": 2,
@@ -238,6 +238,22 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Soria",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-02T22:00:00+01:00",
+"expires": "2026-12-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-02T22:00:00+01:00",
 "expires": "2026-12-02T23:59:59+01:00"
