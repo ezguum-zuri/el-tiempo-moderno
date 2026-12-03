@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-03T12:58:34+00:00",
+"updated": "2026-12-03T17:41:55+00:00",
 "warnings": [
 {
 "level": 2,
@@ -85,14 +85,6 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Tajo y Alagón",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-03T22:00:00+01:00",
-"expires": "2026-12-04T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Sur, Vegas y Oeste",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T22:00:00+01:00",
@@ -136,7 +128,15 @@
 "zone": "Meseta cacereña",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-03T22:00:00+01:00",
-"expires": "2026-12-04T09:59:59+01:00"
+"expires": "2026-12-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-03T22:00:00+01:00",
+"expires": "2026-12-04T11:59:59+01:00"
 },
 {
 "level": 2,
