@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-04T22:35:32+00:00",
+"updated": "2026-12-04T23:36:55+00:00",
 "warnings": [
 {
 "level": 2,
@@ -265,6 +265,22 @@
 "desc": "Precipitación acumulada en una hora: 20 mm.",
 "onset": "2026-12-06T04:00:00+01:00",
 "expires": "2026-12-06T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Litoral norte de Alicante",
+"desc": "Precipitación acumulada en 12 horas: 80 mm.",
+"onset": "2026-12-07T00:00:00+01:00",
+"expires": "2026-12-07T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Litoral sur de Valencia",
+"desc": "Precipitación acumulada en 12 horas: 80 mm.",
+"onset": "2026-12-07T00:00:00+01:00",
+"expires": "2026-12-07T11:59:59+01:00"
 }
 ]
 }
