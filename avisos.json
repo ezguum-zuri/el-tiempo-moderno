@@ -1,7 +1,15 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-05T14:46:05+00:00",
+"updated": "2026-12-05T17:44:23+00:00",
 "warnings": [
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur, Vegas y Oeste",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-05T22:00:00+01:00",
+"expires": "2026-12-06T09:59:59+01:00"
+},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
@@ -41,14 +49,6 @@
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-06T00:00:00+01:00",
 "expires": "2026-12-06T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur, Vegas y Oeste",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-06T00:00:00+01:00",
-"expires": "2026-12-06T09:59:59+01:00"
 },
 {
 "level": 2,
