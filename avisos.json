@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-06T04:24:46+00:00",
+"updated": "2026-12-06T07:56:22+00:00",
 "warnings": [
 {
 "level": 2,
@@ -110,9 +110,17 @@
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Litoral norte de Valencia",
-"desc": "Precipitación acumulada en una hora: 20 mm. El aviso afecta al sur de la zona.",
-"onset": "2026-12-06T04:00:00+01:00",
-"expires": "2026-12-06T20:59:59+01:00"
+"desc": "Precipitación acumulada en una hora: 20 mm. El umbral se alcanzará en el sur de la zona.",
+"onset": "2026-12-06T08:00:00+01:00",
+"expires": "2026-12-06T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Litoral norte de Valencia",
+"desc": "Precipitación acumulada en 12 horas: 60 mm. El umbral se alcanzará en el sur de la zona.",
+"onset": "2026-12-06T09:00:00+01:00",
+"expires": "2026-12-06T23:59:59+01:00"
 },
 {
 "level": 2,
