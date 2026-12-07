@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T22:58:49+00:00",
+"updated": "2026-12-07T23:58:21+00:00",
 "warnings": [
 {
 "level": 2,
@@ -121,6 +121,62 @@
 "desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-09T18:00:00-00:00",
 "expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
+"onset": "2026-12-10T00:00:00+01:00",
+"expires": "2026-12-10T15:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"onset": "2026-12-10T00:00:00+01:00",
+"expires": "2026-12-10T13:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - El Hierro",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Norte de Tenerife",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Este, sur y oeste de Tenerife",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Oeste de La Palma",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - La Gomera",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
 }
 ]
 }
