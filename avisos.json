@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T10:14:07+00:00",
+"updated": "2026-12-07T11:27:46+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Litoral norte de Alicante",
-"desc": "Precipitación acumulada en una hora: 20 mm.",
-"onset": "2026-12-06T11:00:00+01:00",
-"expires": "2026-12-07T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Litoral sur de Valencia",
-"desc": "Precipitación acumulada en una hora: 20 mm.",
-"onset": "2026-12-06T11:00:00+01:00",
-"expires": "2026-12-07T11:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
@@ -38,9 +22,9 @@
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Litoral sur de Alicante",
-"desc": "Precipitación acumulada en una hora: 25 mm.",
-"onset": "2026-12-07T08:00:00+01:00",
-"expires": "2026-12-07T11:59:59+01:00"
+"desc": "Precipitación acumulada en 12 horas: 60 mm. Se han acumulado 60 mm en Torrevieja, con intensidades de 25 mm en 1h. Los chubascos fuertes pueden persistir en esta zona en las inmediatas horas.",
+"onset": "2026-12-07T11:00:00+01:00",
+"expires": "2026-12-07T14:59:59+01:00"
 },
 {
 "level": 2,
@@ -105,6 +89,46 @@
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con rachas que pueden superar los 80 km/h y olas de 2 a 3 m.",
 "onset": "2026-12-09T06:00:00+01:00",
 "expires": "2026-12-09T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - El Hierro",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Oeste de La Palma",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Este, sur y oeste de Tenerife",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Norte de Tenerife",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - La Gomera",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
 }
 ]
 }
