@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T14:04:05+00:00",
+"updated": "2026-12-07T17:43:24+00:00",
 "warnings": [
 {
 "level": 2,
@@ -23,7 +23,15 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-08T00:00:00+01:00",
+"onset": "2026-12-07T22:00:00+01:00",
+"expires": "2026-12-08T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-07T22:00:00+01:00",
 "expires": "2026-12-08T11:59:59+01:00"
 },
 {
