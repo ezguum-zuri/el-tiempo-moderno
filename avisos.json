@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T08:41:19+00:00",
+"updated": "2026-12-07T10:14:07+00:00",
 "warnings": [
 {
 "level": 2,
@@ -37,62 +37,6 @@
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
-"zone": "Sol y Guadalhorce",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. Pueden ir acompañadas de tormentas.",
-"onset": "2026-12-06T20:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha albaceteña",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Parameras de Molina",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Centro de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Alcaraz y Segura",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Noroeste de Murcia",
-"desc": "Visibilidad: 200 m. Más intensas en la mitad suroeste de la zona.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Sol y Guadalhorce",
-"desc": "Precipitación acumulada en una hora: 15 mm. Pueden ir acompañadas de tormentas.",
-"onset": "2026-12-07T00:00:00+01:00",
-"expires": "2026-12-07T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
 "zone": "Litoral sur de Alicante",
 "desc": "Precipitación acumulada en una hora: 25 mm.",
 "onset": "2026-12-07T08:00:00+01:00",
@@ -101,8 +45,32 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Guadiana",
+"zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T00:00:00+01:00",
+"expires": "2026-12-08T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T00:00:00+01:00",
+"expires": "2026-12-08T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
+"onset": "2026-12-08T00:00:00+01:00",
+"expires": "2026-12-08T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha conquense",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T00:00:00+01:00",
 "expires": "2026-12-08T09:59:59+01:00"
 },
@@ -110,15 +78,7 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "La Mancha albaceteña",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-08T00:00:00+01:00",
-"expires": "2026-12-08T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha de Ciudad Real",
-"desc": "Visibilidad: 200 m.",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T00:00:00+01:00",
 "expires": "2026-12-08T09:59:59+01:00"
 },
@@ -126,7 +86,15 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "La Mancha toledana",
-"desc": "Visibilidad: 200 m.",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
+"onset": "2026-12-08T00:00:00+01:00",
+"expires": "2026-12-08T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T00:00:00+01:00",
 "expires": "2026-12-08T09:59:59+01:00"
 },
