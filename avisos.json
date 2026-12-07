@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T17:43:24+00:00",
+"updated": "2026-12-07T19:02:31+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Estrecho",
-"desc": "Precipitación acumulada en una hora: 15 mm. Pueden ir acompañadas de tormentas.",
-"onset": "2026-12-06T20:00:00+01:00",
-"expires": "2026-12-07T20:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Ceuta",
-"desc": "Precipitación acumulada en 12 horas: 40 mm. Pueden ir acompañadas de tormentas.",
-"onset": "2026-12-06T20:00:00+01:00",
-"expires": "2026-12-07T20:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
@@ -81,6 +65,14 @@
 "desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T00:00:00+01:00",
 "expires": "2026-12-08T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T09:59:59+01:00"
 },
 {
 "level": 2,
