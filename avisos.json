@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-07T06:42:37+00:00",
+"updated": "2026-12-07T08:41:19+00:00",
 "warnings": [
 {
 "level": 2,
@@ -94,9 +94,9 @@
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Litoral sur de Alicante",
-"desc": "Precipitación acumulada en una hora: 25 mm. Chubascos de intensidad torrencial con registros observados en el entorno de Torrevieja, desplazándose hacia el suroeste.",
-"onset": "2026-12-07T06:00:00+01:00",
-"expires": "2026-12-07T08:59:59+01:00"
+"desc": "Precipitación acumulada en una hora: 25 mm.",
+"onset": "2026-12-07T08:00:00+01:00",
+"expires": "2026-12-07T11:59:59+01:00"
 },
 {
 "level": 2,
