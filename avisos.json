@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-08T18:10:54+00:00",
+"updated": "2026-12-08T20:30:41+00:00",
 "warnings": [
 {
 "level": 2,
@@ -39,6 +39,22 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Centro de Huesca",
 "desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T22:00:00+01:00",
+"expires": "2026-12-09T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
+"onset": "2026-12-08T22:00:00+01:00",
+"expires": "2026-12-09T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T22:00:00+01:00",
 "expires": "2026-12-09T11:59:59+01:00"
 },
@@ -97,22 +113,6 @@
 "desc": "Temperatura mínima: -6 ºC.",
 "onset": "2026-12-09T00:00:00+01:00",
 "expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Valle del Guadiana",
-"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "La Mancha de Ciudad Real",
-"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T11:59:59+01:00"
 },
 {
 "level": 2,
