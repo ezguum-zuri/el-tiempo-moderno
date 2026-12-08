@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-08T10:39:56+00:00",
+"updated": "2026-12-08T11:41:51+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T22:00:00+01:00",
-"expires": "2026-12-08T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-07T22:00:00+01:00",
-"expires": "2026-12-08T11:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
@@ -182,17 +166,33 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
-"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
 "onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T15:59:59+01:00"
+"expires": "2026-12-10T10:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
 "onset": "2026-12-10T00:00:00+01:00",
 "expires": "2026-12-10T13:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Oeste de La Palma",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - La Gomera",
+"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-10T00:00:00-00:00",
+"expires": "2026-12-10T23:59:59-00:00"
 },
 {
 "level": 2,
@@ -214,22 +214,6 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Este, sur y oeste de Tenerife",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-10T00:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Oeste de La Palma",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-10T00:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - La Gomera",
 "desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-10T00:00:00-00:00",
 "expires": "2026-12-10T23:59:59-00:00"
