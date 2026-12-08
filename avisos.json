@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-08T09:37:10+00:00",
+"updated": "2026-12-08T10:39:56+00:00",
 "warnings": [
 {
 "level": 2,
@@ -24,7 +24,7 @@
 "zone": "Centro de Lugo",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-08T21:00:00+01:00",
-"expires": "2026-12-08T23:59:59+01:00"
+"expires": "2026-12-09T09:59:59+01:00"
 },
 {
 "level": 2,
@@ -32,12 +32,100 @@
 "zone": "Sur de Lugo",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-08T21:00:00+01:00",
-"expires": "2026-12-08T23:59:59+01:00"
+"expires": "2026-12-09T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Centro de Lugo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T22:00:00+01:00",
+"expires": "2026-12-09T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T22:00:00+01:00",
+"expires": "2026-12-09T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-08T22:00:00+01:00",
+"expires": "2026-12-09T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Sur de Ourense",
+"desc": "Temperatura mínima: -4 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Cantabria del Ebro",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Serranía de Guadalajara",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Visibilidad: 200 m. Visibilidad 200 m.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Parameras de Molina",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Albarracín y Jiloca",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Ibérica de Burgos",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-09T00:00:00+01:00",
+"expires": "2026-12-09T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Vegas del Guadiana",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-09T00:00:00+01:00",
 "expires": "2026-12-09T09:59:59+01:00"
@@ -53,8 +141,8 @@
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - El Hierro",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"zone": "Costa - Este, sur y oeste de Tenerife",
+"desc": "Viento del Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-09T18:00:00-00:00",
 "expires": "2026-12-09T23:59:59-00:00"
 },
@@ -62,15 +150,7 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Oeste de La Palma",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-09T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Este, sur y oeste de Tenerife",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"desc": "Viento del Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-09T18:00:00-00:00",
 "expires": "2026-12-09T23:59:59-00:00"
 },
@@ -78,7 +158,7 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Norte de Tenerife",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"desc": "Viento del Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-09T18:00:00-00:00",
 "expires": "2026-12-09T23:59:59-00:00"
 },
@@ -86,7 +166,15 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - La Gomera",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
+"desc": "Viento del Noreste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-09T18:00:00-00:00",
+"expires": "2026-12-09T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - El Hierro",
+"desc": "Viento del Noreste de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-09T18:00:00-00:00",
 "expires": "2026-12-09T23:59:59-00:00"
 },
