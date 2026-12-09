@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-09T22:30:35+00:00",
+"updated": "2026-12-09T23:42:50+00:00",
 "warnings": [
 {
 "level": 2,
@@ -417,6 +417,22 @@
 "desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
 "onset": "2026-12-11T21:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T15:59:59+01:00"
 }
 ]
 }
