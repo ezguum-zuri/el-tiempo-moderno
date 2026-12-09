@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-09T07:18:38+00:00",
+"updated": "2026-12-09T09:27:43+00:00",
 "warnings": [
 {
 "level": 2,
@@ -57,62 +57,6 @@
 "desc": "Visibilidad: 200 m. Visibilidad 200 m.",
 "onset": "2026-12-08T22:00:00+01:00",
 "expires": "2026-12-09T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sur de Ourense",
-"desc": "Temperatura mínima: -4 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Cantabria del Ebro",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Serranía de Guadalajara",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Parameras de Molina",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Ibérica de Burgos",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Vegas del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Albarracín y Jiloca",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-09T00:00:00+01:00",
-"expires": "2026-12-09T08:59:59+01:00"
 },
 {
 "level": 2,
@@ -174,7 +118,7 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Sur de Lugo",
-"desc": "Visibilidad: 0 m.",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-09T22:00:00+01:00",
 "expires": "2026-12-09T23:59:59+01:00"
 },
@@ -182,7 +126,7 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Centro de Lugo",
-"desc": "Visibilidad: 0 m.",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-09T22:00:00+01:00",
 "expires": "2026-12-09T23:59:59+01:00"
 },
