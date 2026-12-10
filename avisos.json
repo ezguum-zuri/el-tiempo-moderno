@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-10T07:21:06+00:00",
+"updated": "2026-12-10T09:45:23+00:00",
 "warnings": [
 {
 "level": 2,
@@ -69,22 +69,6 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Centro de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-09T22:00:00+01:00",
-"expires": "2026-12-10T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-09T22:00:00+01:00",
-"expires": "2026-12-10T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Ávila",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-09T22:00:00+01:00",
@@ -108,83 +92,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sur de Ourense",
-"desc": "Temperatura mínima: -5 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Albarracín y Jiloca",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Serranía de Guadalajara",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Parameras de Molina",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
 "onset": "2026-12-10T00:00:00+01:00",
 "expires": "2026-12-10T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Vegas del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Ibérica zaragozana",
-"desc": "Temperatura mínima: -4 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Ibérica de Burgos",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Tajo y Alagón",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-10T00:00:00+01:00",
-"expires": "2026-12-10T09:59:59+01:00"
 },
 {
 "level": 2,
@@ -263,6 +175,14 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Valladolid",
 "desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-10T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-10T22:00:00+01:00",
 "expires": "2026-12-10T23:59:59+01:00"
 },
