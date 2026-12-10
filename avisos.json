@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-10T09:45:23+00:00",
+"updated": "2026-12-10T11:39:30+00:00",
 "warnings": [
 {
 "level": 2,
@@ -60,67 +60,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-09T20:00:00+01:00",
-"expires": "2026-12-10T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-09T22:00:00+01:00",
-"expires": "2026-12-10T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-09T22:00:00+01:00",
-"expires": "2026-12-10T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-09T22:00:00+01:00",
-"expires": "2026-12-10T11:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
-"onset": "2026-12-10T00:00:00+01:00",
+"desc": "Viento del norte y noroeste de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 m.",
+"onset": "2026-12-10T11:00:00+01:00",
 "expires": "2026-12-10T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -128,47 +72,15 @@
 "zone": "Meseta de Burgos",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
+"expires": "2026-12-11T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
+"zone": "Meseta de Ávila",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Soria",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
+"expires": "2026-12-11T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -176,7 +88,63 @@
 "zone": "Meseta de Valladolid",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Soria",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-10T22:00:00+01:00",
+"expires": "2026-12-11T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -184,12 +152,12 @@
 "zone": "Centro de Lugo",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-10T23:59:59+01:00"
+"expires": "2026-12-11T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
+"zone": "Prelitoral sur de Tarragona",
 "desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
@@ -197,8 +165,8 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
+"zone": "Litoral norte de Castellón",
+"desc": "Rachas máximas: 70 km/h. Viento de noroeste. Afecta especialmente al interior de la zona.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
 },
@@ -212,75 +180,35 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
+"onset": "2026-12-11T00:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Burgos",
-"desc": "Visibilidad: 100 m.",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T11:59:59+01:00"
 },
 {
 "level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Sanabria",
+"desc": "Temperatura mínima: -6 ºC.",
 "onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
+"expires": "2026-12-11T08:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Soria",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
+"expires": "2026-12-11T09:59:59+01:00"
 },
 {
 "level": 2,
@@ -292,19 +220,19 @@
 },
 {
 "level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T11:59:59+01:00"
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Rachas máximas: 90 km/h. Viento de componente norte. Principalmente en cotas altas.",
+"onset": "2026-12-11T06:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
 },
 {
 "level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Centro de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T09:59:59+01:00"
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Rachas máximas: 90 km/h. Viento de componente norte. Principalmente en cotas altas.",
+"onset": "2026-12-11T06:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -316,27 +244,195 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Rachas máximas: 90 km/h. Viento de componente norte. Principalmente en cotas altas.",
-"onset": "2026-12-11T12:00:00+01:00",
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
+"onset": "2026-12-11T18:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Lleida",
-"desc": "Rachas máximas: 90 km/h. Viento de componente norte. Principalmente en cotas altas.",
-"onset": "2026-12-11T12:00:00+01:00",
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
 "desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
-"onset": "2026-12-11T21:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Vegas del Guadiana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -348,11 +444,19 @@
 },
 {
 "level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Menorca",
-"desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T15:59:59+01:00"
+"expires": "2026-12-12T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-12T00:00:00+01:00",
+"expires": "2026-12-12T09:59:59+01:00"
 }
 ]
 }
