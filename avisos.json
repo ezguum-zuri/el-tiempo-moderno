@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-11T08:17:58+00:00",
+"updated": "2026-12-11T10:06:26+00:00",
 "warnings": [
 {
 "level": 3,
@@ -101,42 +101,10 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Centro de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-11T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Lugo",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-10T22:00:00+01:00",
-"expires": "2026-12-11T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Tajo y Alagón",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Vegas del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T09:59:59+01:00"
 },
 {
 "level": 2,
@@ -197,78 +165,6 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Burgos",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-11T22:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Centro de Lugo",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T22:00:00+01:00",
@@ -293,17 +189,17 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
+"zone": "Meseta de Ávila",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
+"onset": "2026-12-11T22:00:00+01:00",
 "expires": "2026-12-12T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
+"zone": "Bierzo de León",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
+"onset": "2026-12-11T22:00:00+01:00",
 "expires": "2026-12-12T11:59:59+01:00"
 },
 {
@@ -311,7 +207,55 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de León",
 "desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-12T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-11T22:00:00+01:00",
 "expires": "2026-12-12T11:59:59+01:00"
 },
 {
@@ -321,22 +265,6 @@
 "desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 m.",
 "onset": "2026-12-12T00:00:00+01:00",
 "expires": "2026-12-12T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -357,42 +285,10 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Vegas del Guadiana",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-12T00:00:00+01:00",
 "expires": "2026-12-12T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Burgos",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-12T00:00:00+01:00",
-"expires": "2026-12-12T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -417,6 +313,86 @@
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-12T00:00:00+01:00",
 "expires": "2026-12-12T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Ávila",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Salamanca",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Soria",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-12T22:00:00+01:00",
+"expires": "2026-12-12T23:59:59+01:00"
 }
 ]
 }
