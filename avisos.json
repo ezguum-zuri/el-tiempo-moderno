@@ -1,7 +1,23 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-11T04:17:22+00:00",
+"updated": "2026-12-11T08:17:58+00:00",
 "warnings": [
+{
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 100 km/h. Viento del noroeste.",
+"onset": "2026-12-11T07:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 100 km/h. Viento del noroeste, afectando preferentemente al tercio sur.",
+"onset": "2026-12-11T07:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
@@ -100,51 +116,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral norte de Castellón",
-"desc": "Rachas máximas: 70 km/h. Viento de noroeste. Afecta especialmente al interior de la zona.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 80 km/h. Viento de noroeste.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T08:59:59+01:00"
 },
 {
 "level": 2,
@@ -161,14 +137,6 @@
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T00:00:00+01:00",
 "expires": "2026-12-11T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral sur de Tarragona",
-"desc": "Intervalos de viento del noroeste de 50 a 60 km/h (fuerza 7).",
-"onset": "2026-12-11T00:00:00+01:00",
-"expires": "2026-12-11T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -192,6 +160,30 @@
 "zone": "Costa - Ampurdán",
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
 "onset": "2026-12-11T06:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-11T07:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Tarragona",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"onset": "2026-12-11T07:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Castellón",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste. Afecta especialmente al interior de la zona.",
+"onset": "2026-12-11T07:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
 },
 {
@@ -278,6 +270,22 @@
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Valdeorras",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-11T22:00:00+01:00",
+"expires": "2026-12-11T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Lugo",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-11T22:00:00+01:00",
 "expires": "2026-12-11T23:59:59+01:00"
