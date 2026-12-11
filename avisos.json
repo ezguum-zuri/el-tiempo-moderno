@@ -1,47 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-10T23:14:23+00:00",
+"updated": "2026-12-11T00:28:29+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Oeste de La Palma",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - La Gomera",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - El Hierro",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Este, sur y oeste de Tenerife",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Norte de Tenerife",
-"desc": "Viento del Este o Noreste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-09T18:00:00-00:00",
-"expires": "2026-12-10T23:59:59-00:00"
-},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
