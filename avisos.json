@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-12T18:55:35+00:00",
+"updated": "2026-12-13T07:55:24+00:00",
 "warnings": [
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
-"onset": "2026-12-11T12:00:00+01:00",
-"expires": "2026-12-12T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Menorca",
-"desc": "Viento del norte de 40 a 60 km/h (fuerza 6 a 7) y olas de 3 a 4 metros.",
-"onset": "2026-12-11T18:00:00+01:00",
-"expires": "2026-12-12T19:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
@@ -140,25 +124,33 @@
 },
 {
 "level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Oeste de La Palma",
-"desc": "Precipitación acumulada en una hora: 15 mm. Especialmente en la vertiente este. No se descarta que vaya acompañada de tormenta.",
-"onset": "2026-12-13T12:00:00-00:00",
-"expires": "2026-12-13T23:59:59-00:00"
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Parameras de Molina",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-13T00:00:00+01:00",
+"expires": "2026-12-13T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Este de La Palma",
-"desc": "Precipitación acumulada en una hora: 15 mm. Especialmente en la vertiente este. No se descarta que vaya acompañada de tormenta.",
-"onset": "2026-12-13T12:00:00-00:00",
+"desc": "Precipitación acumulada en una hora: 15 mm. Chubascos localmente fuertes observados. Pueden ir acompañados de tormentas.",
+"onset": "2026-12-13T00:00:00-00:00",
 "expires": "2026-12-13T23:59:59-00:00"
 },
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Cumbres de La Palma",
-"desc": "Precipitación acumulada en una hora: 15 mm. Especialmente en la vertiente este. No se descarta que vaya acompañada de tormenta.",
+"desc": "Precipitación acumulada en una hora: 15 mm. No se descarta que los chubascos vayan acompañados de tormentas.",
+"onset": "2026-12-13T12:00:00-00:00",
+"expires": "2026-12-13T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Oeste de La Palma",
+"desc": "Precipitación acumulada en una hora: 15 mm. No se descarta que los chubascos vayan acompañados de tormentas.",
 "onset": "2026-12-13T12:00:00-00:00",
 "expires": "2026-12-13T23:59:59-00:00"
 },
@@ -285,6 +277,14 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta cacereña",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-13T22:00:00+01:00",
+"expires": "2026-12-13T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Burgos",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-14T00:00:00+01:00",
@@ -399,6 +399,14 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Zamora",
 "desc": "Visibilidad: 100 m.",
+"onset": "2026-12-14T00:00:00+01:00",
+"expires": "2026-12-14T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta cacereña",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-14T00:00:00+01:00",
 "expires": "2026-12-14T11:59:59+01:00"
 }
