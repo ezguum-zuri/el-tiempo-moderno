@@ -1,113 +1,9 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-14T10:59:55+00:00",
+"updated": "2026-12-15T08:32:29+00:00",
 "warnings": [
 {
 "level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Este de La Palma",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-13T10:00:00-00:00",
-"expires": "2026-12-14T17:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-13T22:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-13T22:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Soria",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Burgos",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-14T10:00:00+01:00",
-"expires": "2026-12-14T11:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
@@ -180,19 +76,51 @@
 },
 {
 "level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Albarracín y Jiloca",
-"desc": "Temperatura mínima: -6 ºC.",
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-14T22:00:00+01:00",
+"expires": "2026-12-15T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-14T22:00:00+01:00",
+"expires": "2026-12-15T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-14T22:00:00+01:00",
+"expires": "2026-12-15T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-15T00:00:00+01:00",
-"expires": "2026-12-15T08:59:59+01:00"
+"expires": "2026-12-15T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Parameras de Molina",
+"zone": "Ibérica de Burgos",
 "desc": "Temperatura mínima: -6 ºC.",
 "onset": "2026-12-15T00:00:00+01:00",
-"expires": "2026-12-15T08:59:59+01:00"
+"expires": "2026-12-15T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de temperaturas mínimas de nivel amarillo",
+"zone": "Sanabria",
+"desc": "Temperatura mínima: -6 ºC.",
+"onset": "2026-12-15T00:00:00+01:00",
+"expires": "2026-12-15T09:59:59+01:00"
 },
 {
 "level": 2,
