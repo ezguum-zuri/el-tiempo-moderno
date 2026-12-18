@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-17T20:59:54+00:00",
+"updated": "2026-12-18T00:25:59+00:00",
 "warnings": [
 {
 "level": 4,
@@ -73,6 +73,94 @@
 "desc": "Mar combinada del noroeste de 8 a 10 m. Además, viento del oeste de 62 a 88 km/h (fuerza 8 o 9).",
 "onset": "2026-12-19T21:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 50 a 74 km/h (fuerza 7 u 8) rolando a noroeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 50 a 74 km/h (fuerza 7 u 8) rolando a noroeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T14:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 8 a 10 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T15:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - A Mariña",
+"desc": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T10:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Rias Baixas",
+"desc": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T09:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Oeste de A Coruña",
+"desc": "Mar combinada del noroeste de 8 a 10 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T15:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Suroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T09:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T17:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del noroeste de 8 a 9 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T09:59:59+01:00"
+},
+{
+"level": 4,
+"title": "Aviso de costeros de nivel rojo",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinada del noroeste de 8 a 9 m aumentando a 9 a 10 m mar adentro. Además, viento del oeste de 61 a 74 km/h (fuerza 8) rolando a noroeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T17:59:59+01:00"
 },
 {
 "level": 3,
@@ -187,36 +275,116 @@
 "expires": "2026-12-19T23:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Interior de Pontevedra",
-"desc": "Precipitación acumulada en 12 horas: 40 mm.",
-"onset": "2026-12-17T12:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Poniente y Almería Capital",
+"desc": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T09:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Litoral sur de Girona",
-"desc": "Precipitación acumulada en una hora: 20 mm. Los chubascos pueden ir acompañados de tormenta.",
-"onset": "2026-12-17T14:00:00+01:00",
-"expires": "2026-12-17T21:59:59+01:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Melilla",
+"desc": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Ampurdán",
-"desc": "Precipitación acumulada en una hora: 20 mm. Los chubascos pueden ir acompañados de tormenta.",
-"onset": "2026-12-17T14:00:00+01:00",
-"expires": "2026-12-17T21:59:59+01:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Suroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Prelitoral de Girona",
-"desc": "Precipitación acumulada en una hora: 20 mm. Los chubascos pueden ir acompañados de tormenta.",
-"onset": "2026-12-17T14:00:00+01:00",
-"expires": "2026-12-17T21:59:59+01:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Rias Baixas",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - A Mariña",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T11:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 50 a 74 km/h (fuerza 7 u 8).",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral sur de Tarragona",
+"desc": "Viento del noroeste de 60 a 70 km/h (fuerza 8) y, mar adentro, olas de 2 a 3 m.",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
+"onset": "2026-12-20T15:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T16:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Oeste de A Coruña",
+"desc": "Mar combinada del noroeste de 6 a 8 m.",
+"onset": "2026-12-20T16:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
+"onset": "2026-12-20T18:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
+"onset": "2026-12-20T18:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -237,190 +405,6 @@
 {
 "level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
-"onset": "2026-12-17T15:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Noroeste de A Coruña",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Oeste de A Coruña",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Interior de A Coruña",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Cordillera y Picos de Europa",
-"desc": "Rachas máximas: 90 km/h. Componente Sur.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Suroeste de A Coruña",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "A Mariña",
-"desc": "Rachas máximas: 80 km/h. Viento del suroeste.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Miño de Pontevedra",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Miño de Ourense",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Noroeste de Ourense",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Sur de Ourense",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Interior de Pontevedra",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Rias Baixas",
-"desc": "Precipitación acumulada en una hora: 15 mm.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Suroeste de A Coruña",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Noroeste de A Coruña",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Sur de Ourense",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Interior de A Coruña",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Noroeste de Ourense",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Rias Baixas",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Oeste de A Coruña",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Miño de Ourense",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Miño de Pontevedra",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de tormentas de nivel amarillo",
-"zone": "Interior de Pontevedra",
-"desc": "Las tormentas pueden ir acompañadas de granizo pequeño.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
 "zone": "Cordillera Cantábrica de León",
 "desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
 "onset": "2026-12-17T18:00:00+01:00",
@@ -433,38 +417,6 @@
 "desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
 "onset": "2026-12-17T18:00:00+01:00",
 "expires": "2026-12-18T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Rias Baixas",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Suroeste de A Coruña",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Miño de Pontevedra",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - A Mariña",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-17T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -1425,6 +1377,294 @@
 "desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
 "onset": "2026-12-19T20:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Axarquía",
+"desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Almanzora y Los Vélez",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ibiza y Formentera",
+"desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sol y Guadalhorce",
+"desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sierra Tramontana",
+"desc": "Viento del oeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T03:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nevada y Alpujarras",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Costa granadina",
+"desc": "Viento del oeste y noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sur de Mallorca",
+"desc": "Viento del oeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T03:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Cordillera Cantábrica de Palencia",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Los acumulados se esperan por encima de 1200 metros.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T16:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Cordillera Cantábrica de León",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Los acumulados se esperan por encima de 1200 metros. El aviso proviene del día anterior.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Sanabria",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros. El aviso proviene del día anterior.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del oeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T03:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Levante mallorquín",
+"desc": "Viento del oeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T03:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral de Barcelona",
+"desc": "Viento del oeste y suroeste con intervalos de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del oeste y suroeste con intervalos de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Girona",
+"desc": "Viento del oeste y suroeste con intervalos de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral norte de Alicante",
+"desc": "Viento del oeste y noroeste de 50 a 60 km(h (fuerza 7).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Valencia",
+"desc": "Viento del oeste y noroeste de 50 a 60 km(h (fuerza 7).",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Melilla",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-20T00:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Poniente y Almería Capital",
+"desc": "Viento del oeste y noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Esta acumulación se espera a partir de 1100-1200 m.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral norte de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior sur de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-20T10:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Valle de Arán",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Esta acumulación se espera a partir de 1200-1300 m.",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Esta acumulación se espera a partir de 1200-1300 m.",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral norte de Tarragona",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y, mar adentro, olas de 2 a 3 m.",
+"onset": "2026-12-20T12:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sierra Tramontana",
+"desc": "Viento del noroeste de 50 a 60 km(h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-20T14:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del noroeste de 50 a 60 km(h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-20T14:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Norte y nordeste de Mallorca",
+"desc": "Viento del noroeste de 50 a 60 km(h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-20T14:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sur de Mallorca",
+"desc": "Viento del noroeste de 50 a 60 km(h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-20T14:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-20T18:00:00+01:00",
+"expires": "2026-12-20T23:59:59+01:00"
 }
 ]
 }
