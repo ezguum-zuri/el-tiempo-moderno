@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-18T00:25:59+00:00",
+"updated": "2026-12-18T05:54:29+00:00",
 "warnings": [
 {
 "level": 4,
@@ -385,38 +385,6 @@
 "desc": "Mar combinada del noroeste de 6 a 8 m. Además, viento del noroeste de 61 a 74 km/h (fuerza 8).",
 "onset": "2026-12-20T18:00:00+01:00",
 "expires": "2026-12-20T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Oeste de A Coruña",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T14:00:00+01:00",
-"expires": "2026-12-18T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7) durante la tarde. Mar combinada del noroeste de 4 a 5 m.",
-"onset": "2026-12-17T14:00:00+01:00",
-"expires": "2026-12-18T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de León",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-18T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de Palencia",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
-"onset": "2026-12-17T18:00:00+01:00",
-"expires": "2026-12-18T05:59:59+01:00"
 },
 {
 "level": 2,
