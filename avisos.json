@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-18T12:19:02+00:00",
+"updated": "2026-12-18T17:47:01+00:00",
 "warnings": [
 {
 "level": 4,
@@ -500,14 +500,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. Estas acumulaciones se esperan a partir de unos 1200-1300 m.",
-"onset": "2026-12-18T03:00:00+01:00",
-"expires": "2026-12-18T14:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Sierra Tramontana",
 "desc": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
@@ -649,14 +641,6 @@
 "desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
 "onset": "2026-12-18T12:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral sur de Castellón",
-"desc": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m.",
-"onset": "2026-12-18T12:00:00+01:00",
-"expires": "2026-12-18T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -1077,9 +1061,9 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "La Mancha de Ciudad Real",
+"zone": "Alcarria conquense",
 "desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
+"onset": "2026-12-19T10:00:00+01:00",
 "expires": "2026-12-19T19:59:59+01:00"
 },
 {
@@ -1087,15 +1071,7 @@
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Serranía de Guadalajara",
 "desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sierra de Madrid",
-"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
+"onset": "2026-12-19T10:00:00+01:00",
 "expires": "2026-12-19T19:59:59+01:00"
 },
 {
@@ -1103,103 +1079,7 @@
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "La Mancha albaceteña",
 "desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Serranía de Cuenca",
-"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Tajo",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Parameras de Molina",
-"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Alcarria conquense",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "La Mancha toledana",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Montes del norte y Anchuras",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "La Mancha conquense",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Metropolitana y Henares",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Montes de Toledo",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sur, Vegas y Oeste",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Guadiana",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sierra de San Vicente",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
+"onset": "2026-12-19T10:00:00+01:00",
 "expires": "2026-12-19T19:59:59+01:00"
 },
 {
@@ -1207,7 +1087,127 @@
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Alcarria de Guadalajara",
 "desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Montes del norte y Anchuras",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "La Mancha conquense",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Sierras de Alcudia y Madrona",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Guadiana",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "La Mancha de Ciudad Real",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Serranía de Cuenca",
+"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Parameras de Molina",
+"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Tajo",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Montes de Toledo",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Hellín y Almansa",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "La Mancha toledana",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Sierra de San Vicente",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Sierra de Madrid",
+"desc": "Rachas máximas: 80 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Metropolitana y Henares",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
+"expires": "2026-12-19T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Sur, Vegas y Oeste",
+"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
+"onset": "2026-12-19T10:00:00+01:00",
 "expires": "2026-12-19T19:59:59+01:00"
 },
 {
@@ -1305,14 +1305,6 @@
 "desc": "Acumulación de nieve en 24 horas: 15 cm. Acumulaciones de nieve mayores de 15 por encima de 900-1000 metros. Este aviso continúa el día siguiente.",
 "onset": "2026-12-19T12:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Hellín y Almansa",
-"desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
-"onset": "2026-12-19T12:00:00+01:00",
-"expires": "2026-12-19T19:59:59+01:00"
 },
 {
 "level": 2,
