@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-19T01:05:26+00:00",
+"updated": "2026-12-19T06:29:53+00:00",
 "warnings": [
 {
 "level": 4,
@@ -199,7 +199,7 @@
 "title": "Aviso de vientos de nivel naranja",
 "zone": "Oeste de A Coruña",
 "desc": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
-"onset": "2026-12-19T06:00:00+01:00",
+"onset": "2026-12-19T04:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
 },
 {
@@ -207,7 +207,7 @@
 "title": "Aviso de vientos de nivel naranja",
 "zone": "Noroeste de A Coruña",
 "desc": "Rachas máximas: 100 km/h. Viento del oeste y suroeste.",
-"onset": "2026-12-19T06:00:00+01:00",
+"onset": "2026-12-19T04:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
 },
 {
@@ -649,38 +649,6 @@
 "desc": "Rachas máximas: 70 km/h. Viento de oeste y suroeste.",
 "onset": "2026-12-18T15:00:00+01:00",
 "expires": "2026-12-19T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Miño de Pontevedra",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-18T19:00:00+01:00",
-"expires": "2026-12-19T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Rias Baixas",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-18T19:00:00+01:00",
-"expires": "2026-12-19T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Suroeste de A Coruña",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Temporalmente viento del suroeste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-18T19:00:00+01:00",
-"expires": "2026-12-19T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - A Mariña",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento del suroeste de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-18T19:00:00+01:00",
-"expires": "2026-12-19T02:59:59+01:00"
 },
 {
 "level": 2,
