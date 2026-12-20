@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-20T19:24:48+00:00",
+"updated": "2026-12-20T22:49:20+00:00",
 "warnings": [
-{
-"level": 4,
-"title": "Aviso de costeros de nivel rojo",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Mar combinada del noroeste de 8 a 10 m. Viento del noroeste de 61 a 74 km/h (fuerza 8). Potencia del oleaje muy alta, puede alcanzar los 500 a 700 kW/m.",
-"onset": "2026-12-20T10:00:00+01:00",
-"expires": "2026-12-20T21:59:59+01:00"
-},
-{
-"level": 4,
-"title": "Aviso de costeros de nivel rojo",
-"zone": "Costa - Bizkaia litoral",
-"desc": "Mar combinada del noroeste de 8 a 10 m. Viento del noroeste de 61 a 74 km/h (fuerza 8). Potencia del oleaje muy alta, puede alcanzar los 500 a 700 kW/m.",
-"onset": "2026-12-20T10:00:00+01:00",
-"expires": "2026-12-20T21:59:59+01:00"
-},
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
@@ -25,14 +9,6 @@
 "desc": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
 "onset": "2026-12-20T00:00:00+01:00",
 "expires": "2026-12-20T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Bizkaia litoral",
-"desc": "Rachas máximas: 110 km/h. Viento de componente oeste.",
-"onset": "2026-12-20T00:00:00+01:00",
-"expires": "2026-12-20T20:59:59+01:00"
 },
 {
 "level": 3,
@@ -301,14 +277,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Gipuzkoa litoral",
-"desc": "Rachas máximas: 100 km/h. Viento de componente oeste.",
-"onset": "2026-12-20T00:00:00+01:00",
-"expires": "2026-12-20T20:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Levante almeriense",
 "desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
 "onset": "2026-12-20T00:00:00+01:00",
@@ -321,14 +289,6 @@
 "desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
 "onset": "2026-12-20T00:00:00+01:00",
 "expires": "2026-12-20T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Guadalentín, Lorca y Águilas",
-"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
-"onset": "2026-12-20T00:00:00+01:00",
-"expires": "2026-12-20T20:59:59+01:00"
 },
 {
 "level": 2,
@@ -353,14 +313,6 @@
 "desc": "Acumulación de nieve en 24 horas: 5 cm. Los acumulados se esperan por encima de 1200 metros.",
 "onset": "2026-12-20T00:00:00+01:00",
 "expires": "2026-12-20T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Vertiente cantábrica de Navarra",
-"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
-"onset": "2026-12-20T06:00:00+01:00",
-"expires": "2026-12-20T20:59:59+01:00"
 },
 {
 "level": 2,
@@ -621,14 +573,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral cántabro",
-"desc": "Rachas máximas: 100 km/h. Viento de componente oeste.",
-"onset": "2026-12-20T12:00:00+01:00",
-"expires": "2026-12-20T20:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
 "onset": "2026-12-20T12:00:00+01:00",
@@ -836,19 +780,27 @@
 },
 {
 "level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral norte de Castellón",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
-"onset": "2026-12-20T20:00:00+01:00",
-"expires": "2026-12-21T09:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Ibiza y Formentera",
 "desc": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
 "onset": "2026-12-20T20:00:00+01:00",
 "expires": "2026-12-21T04:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Alicante",
+"desc": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
+"onset": "2026-12-20T20:00:00+01:00",
+"expires": "2026-12-21T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral norte de Castellón",
+"desc": "Viento del oeste y noroeste de 50 a 60 km(h (fuerza 7).",
+"onset": "2026-12-20T20:00:00+01:00",
+"expires": "2026-12-21T09:59:59+01:00"
 },
 {
 "level": 2,
@@ -889,14 +841,6 @@
 "desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
 "onset": "2026-12-21T00:00:00+01:00",
 "expires": "2026-12-21T10:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral norte de Alicante",
-"desc": "Rachas máximas: 70 km/h. Viento del oeste y noroeste.",
-"onset": "2026-12-21T00:00:00+01:00",
-"expires": "2026-12-21T07:59:59+01:00"
 },
 {
 "level": 2,
