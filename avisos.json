@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-22T15:19:24+00:00",
+"updated": "2026-12-22T20:54:55+00:00",
 "warnings": [
 {
 "level": 3,
@@ -21,26 +21,10 @@
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Melilla",
-"desc": "Viento del oeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 4 m.",
-"onset": "2026-12-22T06:00:00+01:00",
-"expires": "2026-12-22T20:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Ampurdán",
 "desc": "Viento del norte y noroeste de 60 a 80 km/h (fuerza 8 a 9) con olas de 4 a 5 m (ola máxima en torno a 8 m).",
 "onset": "2026-12-22T10:00:00+01:00",
 "expires": "2026-12-23T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Costa granadina",
-"desc": "Rachas máximas: 90 km/h.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
 },
 {
 "level": 3,
@@ -109,70 +93,6 @@
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
-"zone": "Centro y valle de Villaverde",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. Se esperan los mayores acumulados en el entorno de los valles Pasiegos. Localmente podrán alcanzarse los 80-100 mm/12h. En cotas altas, una parte caerá en forma de nieve.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Gipuzkoa interior",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. En todo el episodio de lluvias se pueden alcanzar puntualmente hasta 200 mm.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Gipuzkoa litoral",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. En todo el episodio de lluvias se pueden alcanzar puntualmente hasta 200 mm.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Bizkaia interior",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. En todo el episodio de lluvias se pueden alcanzar puntualmente hasta 200 mm.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Vertiente cantábrica de Navarra",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. En todo el episodio de lluvias se pueden alcanzar puntualmente hasta 200 mm.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Bizkaia litoral",
-"desc": "Precipitación acumulada en 12 horas: 60 mm. En todo el episodio de lluvias se pueden alcanzar puntualmente hasta 200 mm.",
-"onset": "2026-12-21T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Melilla",
-"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-"onset": "2026-12-21T11:00:00+01:00",
-"expires": "2026-12-22T20:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Nevada y Alpujarras",
-"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-"onset": "2026-12-21T18:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
 "zone": "Cordillera y Picos de Europa",
 "desc": "Precipitación acumulada en 12 horas: 40 mm. Estos acumulados se esperan en el Parque Nacional de Picos de Europa.",
 "onset": "2026-12-21T20:00:00+01:00",
@@ -188,22 +108,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Bizkaia litoral",
-"desc": "Rachas máximas: 90 km/h. Viento del noroeste.",
-"onset": "2026-12-21T20:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Gipuzkoa litoral",
-"desc": "Rachas máximas: 90 km/h. Viento del noroeste.",
-"onset": "2026-12-21T20:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
 "zone": "Pirineo navarro",
 "desc": "Acumulación de nieve en 24 horas: 15 cm. Cota de nieve a 800 m. Esta acumulacion se espera por encima de 900 m.",
@@ -212,99 +116,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Cordillera Cantábrica de Burgos",
-"desc": "Precipitación acumulada en 12 horas: 40 mm. En el norte de la zona.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste y norte.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Norte de Burgos",
-"desc": "Precipitación acumulada en 12 horas: 40 mm. En el norte de la zona.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sistema Central de Ávila",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Afectará principalmente a cotas altas.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T18:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sistema Central de Segovia",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Afectará principalmente a cotas altas.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T18:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sierra de Madrid",
-"desc": "Rachas máximas: 80 km/h. Viento de noroeste. Afectará principalmente a cotas altas.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T18:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera y Picos de Europa",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve a 1000 m. Esta acumulación se espera por encima de 1100 m.",
-"onset": "2026-12-22T00:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Bajo Aragón de Teruel",
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-22T06:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-22T06:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Ribera del Ebro de Zaragoza",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-22T06:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Depresión central de Tarragona",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-22T06:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-22T06:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -333,34 +149,10 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior de Alicante",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-22T08:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Litoral norte de Alicante",
 "desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
 "onset": "2026-12-22T08:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Sur de Mallorca",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-22T09:00:00+01:00",
-"expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Sierra de Madrid",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Nevadas en las horas centrales por encima de 1400 metros con acumulados que pueden llegar a 5 cms, más probables en la Sierra Norte. Acumulados más importantes por encima de 1500 metros.",
-"onset": "2026-12-22T09:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -405,42 +197,10 @@
 {
 "level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de León",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. En la mitad este de la zona. Acumulaciones por encima de 1200 a 1300 metros.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-22T16:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
 "zone": "Ibérica de Soria",
 "desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros.",
 "onset": "2026-12-22T10:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de Palencia",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Cordillera Cantábrica de León",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste y norte.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de Burgos",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve entre 1100-1200 metros. Esta acumulación se espera por encima de 1200-1300 metros.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-22T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -452,25 +212,9 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Gúdar y Maestrazgo",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Litoral sur de Tarragona",
 "desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m mar adentro.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-22T10:00:00+01:00",
 "expires": "2026-12-23T05:59:59+01:00"
 },
@@ -481,14 +225,6 @@
 "desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m mar adentro.",
 "onset": "2026-12-22T10:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-22T10:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
 },
 {
 "level": 2,
@@ -548,54 +284,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Altiplano de Murcia",
-"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Costa granadina",
-"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 m.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Vega del Segura",
-"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Noroeste de Murcia",
-"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Guadalentín, Lorca y Águilas",
-"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Campo de Cartagena y Mazarrón",
-"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
-"onset": "2026-12-22T11:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Campo de Cartagena y Mazarrón",
 "desc": "Viento del noroeste con intervalos de 50 a 60 km/h (fuerza 7) olas de 2 a 3 m mar adentro.",
@@ -604,30 +292,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral sur de Valencia",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral sur de Castellón",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral norte de Valencia",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de tormentas de nivel amarillo",
 "zone": "Sierra Tramontana",
 "desc": "Ocasionalmente acompañadas de granizo pequeño.",
@@ -657,22 +321,6 @@
 "desc": "Precipitación acumulada en una hora: 20 mm. Ocasionalmente en forma de granizo pequeño.",
 "onset": "2026-12-22T12:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Girona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prepirineo de Barcelona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
 },
 {
 "level": 2,
@@ -684,83 +332,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle de Arán",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Lleida",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste rolando a norte, afectando principalmente a cotas altas.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Almanzora y Los Vélez",
-"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Nacimiento y Campo de Tabernas",
-"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Poniente y Almería Capital",
-"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
-"onset": "2026-12-22T12:00:00+01:00",
-"expires": "2026-12-23T03:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Oeste de A Coruña",
 "desc": "Mar combinado del noroeste de 4 a 5 m.",
 "onset": "2026-12-22T14:00:00+01:00",
 "expires": "2026-12-22T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Poniente y Almería Capital",
-"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 m.",
-"onset": "2026-12-22T14:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Axarquía",
-"desc": "Rachas máximas: 70 km/h.",
-"onset": "2026-12-22T14:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sol y Guadalhorce",
-"desc": "Rachas máximas: 70 km/h.",
-"onset": "2026-12-22T14:00:00+01:00",
-"expires": "2026-12-22T19:59:59+01:00"
 },
 {
 "level": 2,
@@ -813,10 +389,202 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Girona",
+"desc": "Rachas máximas: 80 km/h. Viento del norte en el Pirineo, afectando principalmente a cotas altas, y viento del noroeste en Tarragona.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del norte en el Pirineo, afectando principalmente a cotas altas, y viento del noroeste en Tarragona.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Rachas máximas: 80 km/h. Viento del norte, afectando principalmente a cotas altas.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle de Arán",
+"desc": "Rachas máximas: 80 km/h. Viento del norte en el Pirineo, afectando principalmente a cotas altas, y viento del noroeste en Tarragona.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Rachas máximas: 80 km/h. Viento del norte en el Pirineo, afectando principalmente a cotas altas, y viento del noroeste en Tarragona.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Gúdar y Maestrazgo",
+"desc": "Rachas máximas: 80 km/h. Viento del norte, afectando principalmente a cotas altas.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prepirineo de Barcelona",
+"desc": "Rachas máximas: 80 km/h. Viento del norte en el Pirineo, afectando principalmente a cotas altas, y viento del noroeste en Tarragona.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Castellón",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m mar adentro.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral norte de Valencia",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m mar adentro.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Valencia",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m mar adentro.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Poniente y Almería Capital",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Almanzora y Los Vélez",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Altiplano de Murcia",
+"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Noroeste de Murcia",
+"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Guadalentín, Lorca y Águilas",
+"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Vega del Segura",
+"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Campo de Cartagena y Mazarrón",
+"desc": "Rachas máximas: 70 km/h. Vientos del noroeste.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Centro y valle de Villaverde",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Se esperan los mayores acumulados en el entorno de los valles Pasiegos.",
+"onset": "2026-12-22T18:00:00+01:00",
+"expires": "2026-12-23T03:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
 "zone": "Norte y nordeste de Mallorca",
 "desc": "Rachas máximas: 70 km/h. Viento del norte, en cabos se pueden superar los 100 km/h.",
 "onset": "2026-12-22T19:00:00+01:00",
 "expires": "2026-12-23T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de tormentas de nivel amarillo",
+"zone": "Sur de Mallorca",
+"desc": "Se observa granizo pequeño significativo.",
+"onset": "2026-12-22T19:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sur de Mallorca",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-22T19:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de tormentas de nivel amarillo",
+"zone": "Interior de Mallorca",
+"desc": "Se observa granizo pequeño significativo.",
+"onset": "2026-12-22T19:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de tormentas de nivel amarillo",
+"zone": "Levante mallorquín",
+"desc": "Ocasionalmente acompañadas de granizo pequeño.",
+"onset": "2026-12-22T19:00:00+01:00",
+"expires": "2026-12-22T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -876,6 +644,14 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Centro de Huesca",
+"desc": "Rachas máximas: 70 km/h. Viento del norte.",
+"onset": "2026-12-23T00:00:00+01:00",
+"expires": "2026-12-23T07:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Levante mallorquín",
 "desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
@@ -896,6 +672,14 @@
 "zone": "Costa - Norte y nordeste de Mallorca",
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
 "onset": "2026-12-23T16:00:00+01:00",
+"expires": "2026-12-23T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Centro de Lugo",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-23T22:00:00+01:00",
 "expires": "2026-12-23T23:59:59+01:00"
 },
 {
@@ -953,6 +737,14 @@
 "desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza 7) olas de 2 a 3 m.",
 "onset": "2026-12-24T00:00:00+01:00",
 "expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Bierzo de León",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-24T00:00:00+01:00",
+"expires": "2026-12-24T11:59:59+01:00"
 },
 {
 "level": 2,
