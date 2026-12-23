@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-23T15:11:59+00:00",
+"updated": "2026-12-23T20:46:46+00:00",
 "warnings": [
 {
 "level": 3,
@@ -22,25 +22,9 @@
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
 "zone": "El Hierro",
-"desc": "Rachas máximas: 90 km/h. Afectando localmente a zonas bajas del norte, pudiendo superarse los 90 km/h.",
+"desc": "Rachas máximas: 90 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte, pudiendo superarse los 90 km/h.",
 "onset": "2026-12-25T06:00:00-00:00",
 "expires": "2026-12-25T15:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Levante mallorquín",
-"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-23T11:00:00+01:00",
-"expires": "2026-12-23T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Sierra Tramontana",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-23T11:00:00+01:00",
-"expires": "2026-12-23T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -245,6 +229,14 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Zamora",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
 "onset": "2026-12-25T00:00:00+01:00",
@@ -308,25 +300,41 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Fuerteventura",
-"desc": "Rachas máximas: 80 km/h. Afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
-"onset": "2026-12-25T03:00:00-00:00",
-"expires": "2026-12-25T13:59:59-00:00"
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-25T00:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Lanzarote",
-"desc": "Rachas máximas: 80 km/h. Afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
 "onset": "2026-12-25T03:00:00-00:00",
 "expires": "2026-12-25T13:59:59-00:00"
 },
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
+"zone": "Fuerteventura",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
+"onset": "2026-12-25T03:00:00-00:00",
+"expires": "2026-12-25T13:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "La Gomera",
+"desc": "Rachas máximas: 70 km/h. Rachas muy fuertes del sureste afectando a vertientes noroeste y suroeste.",
+"onset": "2026-12-25T06:00:00-00:00",
+"expires": "2026-12-25T14:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
 "zone": "Área metropolitana de Tenerife",
-"desc": "Rachas máximas: 80 km/h. Afectando a la fachada norte, sin descartar que se alcancen ocasionalmente los 90 km/h a sotavento de Anaga. Se podrán registrar rachas muy fuertes también a sotavento de la dorsal y, con menor probabilidad, en costas oeste.",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando a la fachada norte, sin descartar que se alcancen los 90 km/h a sotavento de Anaga. No se descartan rachas muy fuertes también a sotavento de la dorsal y, con menor probabilidad, en costas oeste.",
 "onset": "2026-12-25T06:00:00-00:00",
 "expires": "2026-12-25T14:59:59-00:00"
 },
@@ -334,9 +342,17 @@
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Este de La Palma",
-"desc": "Rachas máximas: 70 km/h. Afectando al entorno de Fuencaliente y a municipios al norte de Santa Cruz de La Palma. Baja probabilidad.",
+"desc": "Rachas máximas: 70 km/h. Rachas muy fuertes del sureste afectando al entorno de Fuencaliente y a municipios al norte de Santa Cruz de La Palma. Baja probabilidad.",
 "onset": "2026-12-25T08:00:00-00:00",
 "expires": "2026-12-25T13:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"onset": "2026-12-25T17:00:00+01:00",
+"expires": "2026-12-25T23:59:59+01:00"
 }
 ]
 }
