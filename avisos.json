@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-24T15:06:36+00:00",
+"updated": "2026-12-24T20:43:55+00:00",
 "warnings": [
 {
 "level": 3,
@@ -32,6 +32,62 @@
 "zone": "Costa - Ampurdán",
 "desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
 "onset": "2026-12-24T11:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - A Mariña",
+"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
+"onset": "2026-12-24T18:00:00+01:00",
 "expires": "2026-12-24T23:59:59+01:00"
 },
 {
