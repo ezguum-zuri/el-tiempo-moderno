@@ -1,15 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-24T07:31:16+00:00",
+"updated": "2026-12-24T15:06:36+00:00",
 "warnings": [
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Menorca",
-"desc": "Viento del norte de 60 a 75 km/h (fuerza 8) y olas de 4 a 6 m con ola máxima de 9 m.",
-"onset": "2026-12-23T11:00:00+01:00",
-"expires": "2026-12-24T08:59:59+01:00"
-},
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
@@ -37,273 +29,73 @@
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Norte y nordeste de Mallorca",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 4 m.",
-"onset": "2026-12-23T16:00:00+01:00",
-"expires": "2026-12-24T08:59:59+01:00"
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
+"onset": "2026-12-24T11:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral gaditano",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Estrecho",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Centro de Lugo",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T09:59:59+01:00"
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Bierzo de León",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Soria",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de León",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Burgos",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-23T22:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza 7) olas de 2 a 3 m.",
-"onset": "2026-12-24T00:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - A Mariña",
-"desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Suroeste de A Coruña",
-"desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Oeste de A Coruña",
-"desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral gaditano",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-24T08:00:00+01:00",
-"expires": "2026-12-24T15:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Estrecho",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-24T08:00:00+01:00",
-"expires": "2026-12-24T15:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Menorca",
-"desc": "Olas de 3 m del norte.",
-"onset": "2026-12-24T09:00:00+01:00",
-"expires": "2026-12-24T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Salamanca",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Estrecho",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral gaditano",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-24T22:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral gaditano",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Estrecho",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-25T00:00:00+01:00",
-"expires": "2026-12-25T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-25T00:00:00+01:00",
 "expires": "2026-12-25T11:59:59+01:00"
 },
 {
@@ -311,16 +103,32 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Salamanca",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-25T00:00:00+01:00",
+"onset": "2026-12-24T22:00:00+01:00",
 "expires": "2026-12-25T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-25T00:00:00+01:00",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-24T22:00:00+01:00",
 "expires": "2026-12-25T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-25T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Fuerteventura",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
+"onset": "2026-12-25T03:00:00-00:00",
+"expires": "2026-12-25T13:59:59-00:00"
 },
 {
 "level": 2,
@@ -332,11 +140,19 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Fuerteventura",
-"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando a la mitad oeste, sin descartar que se alcancen ocasionalmente los 90 km/h.",
-"onset": "2026-12-25T03:00:00-00:00",
-"expires": "2026-12-25T13:59:59-00:00"
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - La Gomera",
+"desc": "En el canal entre Tenerife y La Gomera y al norte de la Gomera: viento del sureste de 51 a 60 km/h (fuerza 7).",
+"onset": "2026-12-25T04:00:00-00:00",
+"expires": "2026-12-25T15:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Este, sur y oeste de Tenerife",
+"desc": "En el canal entre Tenerife y La Gomera y al norte de la Gomera: viento del sureste de 51 a 60 km/h (fuerza 7).",
+"onset": "2026-12-25T04:00:00-00:00",
+"expires": "2026-12-25T15:59:59-00:00"
 },
 {
 "level": 2,
@@ -358,7 +174,7 @@
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Este de La Palma",
-"desc": "Rachas máximas: 70 km/h. Rachas muy fuertes del sureste afectando al entorno de Fuencaliente y a municipios al norte de Santa Cruz de La Palma. Baja probabilidad.",
+"desc": "Rachas máximas: 70 km/h. Rachas muy fuertes del sureste afectando al entorno de Fuencaliente y a municipios al norte de Santa Cruz de La Palma.",
 "onset": "2026-12-25T08:00:00-00:00",
 "expires": "2026-12-25T13:59:59-00:00"
 },
@@ -366,17 +182,81 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
-"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
-"onset": "2026-12-25T17:00:00+01:00",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
+"onset": "2026-12-25T15:00:00+01:00",
 "expires": "2026-12-25T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "El Hierro",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte. No se descarta que se alcancen localmente los 90 km/h.",
+"onset": "2026-12-25T16:00:00-00:00",
+"expires": "2026-12-25T23:59:59-00:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-25T22:00:00+01:00",
+"expires": "2026-12-25T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-25T22:00:00+01:00",
+"expires": "2026-12-25T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-25T22:00:00+01:00",
+"expires": "2026-12-25T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-26T00:00:00+01:00",
+"expires": "2026-12-26T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-26T00:00:00+01:00",
+"expires": "2026-12-26T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
-"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) con olas de 2 a 3 m.",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
 "onset": "2026-12-26T00:00:00+01:00",
-"expires": "2026-12-26T02:59:59+01:00"
+"expires": "2026-12-26T01:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-26T00:00:00+01:00",
+"expires": "2026-12-26T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "El Hierro",
+"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte. No se descarta que se alcancen localmente los 90 km/h.",
+"onset": "2026-12-26T00:00:00-00:00",
+"expires": "2026-12-26T18:59:59-00:00"
 }
 ]
 }
