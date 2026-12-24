@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-24T01:15:12+00:00",
+"updated": "2026-12-24T07:31:16+00:00",
 "warnings": [
 {
 "level": 3,
@@ -12,19 +12,27 @@
 },
 {
 "level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Estrecho",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 62 a 74 km/h (fuerza 8).",
+"onset": "2026-12-24T16:00:00+01:00",
+"expires": "2026-12-24T21:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral gaditano",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 62 a 74 km/h (fuerza 8).",
+"onset": "2026-12-24T16:00:00+01:00",
+"expires": "2026-12-24T21:59:59+01:00"
+},
+{
+"level": 3,
 "title": "Aviso de vientos de nivel naranja",
 "zone": "El Hierro",
 "desc": "Rachas máximas: 90 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte, pudiendo superarse los 90 km/h.",
 "onset": "2026-12-25T06:00:00-00:00",
 "expires": "2026-12-25T15:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Menorca",
-"desc": "Rachas máximas: 80 km/h. Viento del norte.",
-"onset": "2026-12-23T11:00:00+01:00",
-"expires": "2026-12-24T02:59:59+01:00"
 },
 {
 "level": 2,
@@ -117,22 +125,6 @@
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral gaditano",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7), superando ocasionalmente los 62 km/h (fuerza 8).",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Estrecho",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7), superando ocasionalmente los 62 km/h (fuerza 8).",
-"onset": "2026-12-24T04:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Noroeste de A Coruña",
 "desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
 "onset": "2026-12-24T04:00:00+01:00",
@@ -161,6 +153,22 @@
 "desc": "Mar combinado del noroeste de en torno a 4 metros, principalmente mar de fondo.",
 "onset": "2026-12-24T04:00:00+01:00",
 "expires": "2026-12-24T13:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral gaditano",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-24T08:00:00+01:00",
+"expires": "2026-12-24T15:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Estrecho",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-24T08:00:00+01:00",
+"expires": "2026-12-24T15:59:59+01:00"
 },
 {
 "level": 2,
@@ -223,6 +231,22 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Sur de Huesca",
 "desc": "Visibilidad: 200 m.",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Estrecho",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-24T22:00:00+01:00",
+"expires": "2026-12-24T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral gaditano",
+"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-24T22:00:00+01:00",
 "expires": "2026-12-24T23:59:59+01:00"
 },
