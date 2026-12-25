@@ -1,23 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-24T20:43:55+00:00",
+"updated": "2026-12-25T01:10:38+00:00",
 "warnings": [
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Estrecho",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 62 a 74 km/h (fuerza 8).",
-"onset": "2026-12-24T16:00:00+01:00",
-"expires": "2026-12-24T21:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral gaditano",
-"desc": "En el Estrecho, principalmente al oeste de Tarifa, y mar adentro al sur de Trafalgar, viento del Levante de 62 a 74 km/h (fuerza 8).",
-"onset": "2026-12-24T16:00:00+01:00",
-"expires": "2026-12-24T21:59:59+01:00"
-},
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
@@ -25,70 +9,6 @@
 "desc": "Rachas máximas: 90 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte, pudiendo superarse los 90 km/h.",
 "onset": "2026-12-25T06:00:00-00:00",
 "expires": "2026-12-25T15:59:59-00:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
-"onset": "2026-12-24T11:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral occidental asturiano",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Bizkaia litoral",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral oriental asturiano",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral cántabro",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - A Mariña",
-"desc": "Mar combinado del Noroeste de 4 a 5 m, principalmente mar de fondo.",
-"onset": "2026-12-24T18:00:00+01:00",
-"expires": "2026-12-24T23:59:59+01:00"
 },
 {
 "level": 2,
