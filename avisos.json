@@ -1,30 +1,30 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-25T15:35:06+00:00",
+"updated": "2026-12-25T20:51:52+00:00",
 "warnings": [
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
-"zone": "El Hierro",
-"desc": "Rachas máximas: 90 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte, pudiendo superarse los 90 km/h.",
-"onset": "2026-12-25T06:00:00-00:00",
-"expires": "2026-12-25T15:59:59-00:00"
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 100 km/h. Viento del noroeste. En zonas expuestas se podrían superar los 120 km/h.",
+"onset": "2026-12-27T06:00:00+01:00",
+"expires": "2026-12-27T17:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - La Gomera",
-"desc": "En el canal entre Tenerife y La Gomera y al norte de la Gomera: viento del sureste de 51 a 60 km/h (fuerza 7).",
-"onset": "2026-12-25T04:00:00-00:00",
-"expires": "2026-12-25T15:59:59-00:00"
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 100 km/h. Viento del noroeste. En zonas expuestas se pueden superar los 120 km/h.",
+"onset": "2026-12-27T06:00:00+01:00",
+"expires": "2026-12-27T17:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Este, sur y oeste de Tenerife",
-"desc": "En el canal entre Tenerife y La Gomera y al norte de la Gomera: viento del sureste de 51 a 60 km/h (fuerza 7).",
-"onset": "2026-12-25T04:00:00-00:00",
-"expires": "2026-12-25T15:59:59-00:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m con ola máxima de 8 m.",
+"onset": "2026-12-27T09:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -63,6 +63,14 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Zamora",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-25T22:00:00+01:00",
+"expires": "2026-12-26T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-25T22:00:00+01:00",
 "expires": "2026-12-26T11:59:59+01:00"
 },
@@ -120,7 +128,7 @@
 "zone": "Interior norte de Castellón",
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
+"expires": "2026-12-27T05:59:59+01:00"
 },
 {
 "level": 2,
@@ -128,7 +136,7 @@
 "zone": "Prelitoral sur de Tarragona",
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
+"expires": "2026-12-27T05:59:59+01:00"
 },
 {
 "level": 2,
@@ -142,8 +150,80 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
-"desc": "Viento del norte o noroeste de 50 a 61 km/h (fuerza 7), ocasionalmente superior a 62 km/h (fuerza 8), y oleaje de 3 a 4 m.",
+"desc": "Viento del norte o noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-27T02:00:00+01:00",
+"expires": "2026-12-27T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-27T06:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-27T09:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-27T09:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Girona",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-27T09:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Bajo Aragón de Teruel",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-27T12:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Depresión central de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-27T12:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Ribera del Ebro de Zaragoza",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-27T12:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-27T12:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Tarragona",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
+"onset": "2026-12-27T15:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
 },
 {
@@ -159,6 +239,22 @@
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Norte y nordeste de Mallorca",
 "desc": "Viento del norte de 50 a 60 km/h (fuerza7) con olas de 3 a 4 m.",
+"onset": "2026-12-27T18:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2026-12-27T18:00:00+01:00",
+"expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-27T18:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
 }
