@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-26T00:59:40+00:00",
+"updated": "2026-12-26T07:10:45+00:00",
 "warnings": [
 {
 "level": 3,
@@ -41,14 +41,6 @@
 "desc": "Viento del norte o noroeste de 60 a 70 km/h (fuerza 8) y olas de 4 m con ola máxima de 7 m.",
 "onset": "2026-12-28T00:00:00+01:00",
 "expires": "2026-12-28T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte de 50 a 60 km/h (fuerza 7), olas de 2 a 3 m.",
-"onset": "2026-12-25T12:00:00+01:00",
-"expires": "2026-12-26T01:59:59+01:00"
 },
 {
 "level": 2,
