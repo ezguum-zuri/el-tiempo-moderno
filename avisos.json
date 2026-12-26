@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-25T20:51:52+00:00",
+"updated": "2026-12-26T00:59:40+00:00",
 "warnings": [
 {
 "level": 3,
@@ -25,6 +25,22 @@
 "desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m con ola máxima de 8 m.",
 "onset": "2026-12-27T09:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Menorca",
+"desc": "Viento del norte de 60 a 7 km/h (fuerza 8) y olas de 4 a 5 m con ola máxima de 8 m.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T08:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte o noroeste de 60 a 70 km/h (fuerza 8) y olas de 4 m con ola máxima de 7 m.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T08:59:59+01:00"
 },
 {
 "level": 2,
@@ -257,6 +273,78 @@
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
 "onset": "2026-12-27T18:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Menorca",
+"desc": "Rachas máximas: 70 km/h. Viento del norte.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Girona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Norte y nordeste de Mallorca",
+"desc": "Viento del norte y nordeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
+"onset": "2026-12-28T00:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sierra Tramontana",
+"desc": "Viento del nordeste con intervalos de 50 a 60 km/h (fuerza 7) y olas de 3 m.",
+"onset": "2026-12-28T03:00:00+01:00",
+"expires": "2026-12-28T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Levante mallorquín",
+"desc": "Viento del norte y nordeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-28T03:00:00+01:00",
+"expires": "2026-12-28T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2026-12-28T09:00:00+01:00",
+"expires": "2026-12-28T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-28T09:00:00+01:00",
+"expires": "2026-12-28T15:59:59+01:00"
 }
 ]
 }
