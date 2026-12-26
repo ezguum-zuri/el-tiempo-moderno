@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-26T18:58:23+00:00",
+"updated": "2026-12-26T22:42:51+00:00",
 "warnings": [
 {
 "level": 3,
@@ -33,14 +33,6 @@
 "desc": "Viento del norte o noroeste de 60 a 70 km/h (fuerza 8) y olas de 4 m con ola máxima de 7 m.",
 "onset": "2026-12-28T00:00:00+01:00",
 "expires": "2026-12-28T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "El Hierro",
-"desc": "Rachas máximas: 80 km/h. Rachas muy fuertes del sureste afectando en especial a zonas bajas del norte. No se descarta que se alcancen localmente los 90 km/h.",
-"onset": "2026-12-25T16:00:00-00:00",
-"expires": "2026-12-26T18:59:59-00:00"
 },
 {
 "level": 2,
