@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-27T02:22:14+00:00",
+"updated": "2026-12-27T09:26:20+00:00",
 "warnings": [
 {
 "level": 3,
@@ -36,14 +36,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Cumbres de La Palma",
-"desc": "Rachas máximas: 70 km/h. Rachas muy fuertes afectando a la zona de El Paso. No se descarta que alcancen ocasionalmente 90 km/h.",
-"onset": "2026-12-26T19:00:00-00:00",
-"expires": "2026-12-27T07:59:59-00:00"
-},
-{
-"level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Valladolid",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
@@ -68,43 +60,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T05:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Depresión central de Lleida",
 "desc": "Visibilidad: 200 m.",
 "onset": "2026-12-27T00:00:00+01:00",
 "expires": "2026-12-27T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte o noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-27T02:00:00+01:00",
-"expires": "2026-12-27T08:59:59+01:00"
 },
 {
 "level": 2,
@@ -191,7 +151,7 @@
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Litoral sur de Tarragona",
 "desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
-"onset": "2026-12-27T15:00:00+01:00",
+"onset": "2026-12-27T12:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
 },
 {
