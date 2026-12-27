@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-27T16:37:28+00:00",
+"updated": "2026-12-27T21:01:39+00:00",
 "warnings": [
 {
 "level": 3,
@@ -21,74 +21,10 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Ampurdán",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Litoral norte de Castellón",
 "desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
 "onset": "2026-12-27T06:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Ribera del Ebro de Zaragoza",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Depresión central de Tarragona",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Bajo Aragón de Teruel",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Lleida",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Girona",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
 },
 {
 "level": 2,
