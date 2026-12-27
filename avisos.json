@@ -1,70 +1,14 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-27T09:26:20+00:00",
+"updated": "2026-12-27T16:37:28+00:00",
 "warnings": [
 {
 "level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 100 km/h. Viento del noroeste. En zonas expuestas se pueden superar los 120 km/h.",
-"onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T17:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 100 km/h. Viento del noroeste. En zonas expuestas se podrían superar los 120 km/h.",
-"onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T17:59:59+01:00"
-},
-{
-"level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Ampurdán",
-"desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m.",
-"onset": "2026-12-27T09:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte o noroeste de 60 a 70 km/h (fuerza 8) y olas de 4 m con ola máxima de 7 m.",
-"onset": "2026-12-28T00:00:00+01:00",
+"desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m con ola máxima de 7 m.",
+"onset": "2026-12-27T10:00:00+01:00",
 "expires": "2026-12-28T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-26T22:00:00+01:00",
-"expires": "2026-12-27T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-26T22:00:00+01:00",
-"expires": "2026-12-27T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-26T22:00:00+01:00",
-"expires": "2026-12-27T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-27T00:00:00+01:00",
-"expires": "2026-12-27T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -88,30 +32,6 @@
 "zone": "Litoral norte de Castellón",
 "desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
 "onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Lleida",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-27T09:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Girona",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-27T09:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-27T09:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
 },
 {
@@ -148,6 +68,30 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Lleida",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
+"onset": "2026-12-27T10:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
+"onset": "2026-12-27T10:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Pirineo de Girona",
+"desc": "Rachas máximas: 80 km/h. Viento de componente norte. Afectará a cotas altas principalmente.",
+"onset": "2026-12-27T10:00:00+01:00",
+"expires": "2026-12-28T05:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Litoral sur de Tarragona",
 "desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
@@ -156,18 +100,10 @@
 },
 {
 "level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Menorca",
-"desc": "Viento del norte y noroeste con intervalos de 50 a 60 km/h (fuerza7) y olas de 3 m.",
-"onset": "2026-12-27T17:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Prelitoral sur de Tarragona",
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T18:00:00+01:00",
+"onset": "2026-12-27T16:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
 },
 {
@@ -175,87 +111,23 @@
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Interior norte de Castellón",
 "desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T18:00:00+01:00",
+"onset": "2026-12-27T16:00:00+01:00",
 "expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Girona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Menorca",
-"desc": "Rachas máximas: 70 km/h. Viento del norte y noroeste.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T14:59:59+01:00"
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m afectando principalmente al este y nordeste de la zona.",
+"onset": "2026-12-27T17:00:00+01:00",
+"expires": "2026-12-28T19:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-28T00:00:00+01:00",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-27T22:00:00+01:00",
 "expires": "2026-12-28T11:59:59+01:00"
 },
 {
@@ -263,31 +135,7 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Ávila",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Pirineo de Lleida",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste. Se alcanzará el umbral en cotas altas.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-28T00:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-28T00:00:00+01:00",
+"onset": "2026-12-27T22:00:00+01:00",
 "expires": "2026-12-28T11:59:59+01:00"
 },
 {
@@ -295,8 +143,40 @@
 "title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Zamora",
 "desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-28T00:00:00+01:00",
+"onset": "2026-12-27T22:00:00+01:00",
 "expires": "2026-12-28T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Palencia",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-27T22:00:00+01:00",
+"expires": "2026-12-28T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-27T22:00:00+01:00",
+"expires": "2026-12-28T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Segovia",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-27T22:00:00+01:00",
+"expires": "2026-12-28T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Menorca",
+"desc": "Rachas máximas: 70 km/h. Viento del norte y noroeste afectando al nordeste de la isla.",
+"onset": "2026-12-28T03:00:00+01:00",
+"expires": "2026-12-28T13:59:59+01:00"
 },
 {
 "level": 2,
@@ -309,6 +189,30 @@
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-28T22:00:00+01:00",
+"expires": "2026-12-28T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-28T22:00:00+01:00",
+"expires": "2026-12-28T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-28T22:00:00+01:00",
+"expires": "2026-12-28T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
 "zone": "Meseta de Valladolid",
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-28T22:00:00+01:00",
@@ -324,11 +228,27 @@
 },
 {
 "level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
 "onset": "2026-12-29T00:00:00+01:00",
-"expires": "2026-12-29T13:59:59+01:00"
+"expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de León",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -337,6 +257,14 @@
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-29T00:00:00+01:00",
 "expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T13:59:59+01:00"
 },
 {
 "level": 2,
