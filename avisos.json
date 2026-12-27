@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-26T22:42:51+00:00",
+"updated": "2026-12-27T02:22:14+00:00",
 "warnings": [
 {
 "level": 3,
@@ -361,6 +361,30 @@
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-28T22:00:00+01:00",
 "expires": "2026-12-28T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T13:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m.",
+"onset": "2026-12-29T00:00:00+01:00",
+"expires": "2026-12-29T11:59:59+01:00"
 }
 ]
 }
