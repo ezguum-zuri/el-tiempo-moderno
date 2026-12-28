@@ -1,140 +1,92 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-28T08:50:48+00:00",
+"updated": "2026-12-28T19:54:15+00:00",
 "warnings": [
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Menorca",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m afectando principalmente al este y nordeste de la zona.",
-"onset": "2026-12-27T17:00:00+01:00",
-"expires": "2026-12-28T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Menorca",
-"desc": "Rachas máximas: 70 km/h. Viento del norte y noroeste afectando al nordeste de la isla.",
-"onset": "2026-12-28T03:00:00+01:00",
-"expires": "2026-12-28T13:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-28T09:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-28T22:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-28T22:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-28T22:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-28T22:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-28T22:00:00+01:00",
-"expires": "2026-12-28T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-29T00:00:00+01:00",
-"expires": "2026-12-29T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-29T00:00:00+01:00",
-"expires": "2026-12-29T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de León",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-29T00:00:00+01:00",
-"expires": "2026-12-29T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-29T00:00:00+01:00",
-"expires": "2026-12-29T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
-"onset": "2026-12-29T00:00:00+01:00",
+"onset": "2026-12-28T10:00:00+01:00",
 "expires": "2026-12-29T13:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m.",
-"onset": "2026-12-29T00:00:00+01:00",
+"zone": "Depresión central de Lleida",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-28T22:00:00+01:00",
+"expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Sur de Huesca",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-28T22:00:00+01:00",
 "expires": "2026-12-29T11:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T18:00:00+01:00",
-"expires": "2026-12-30T23:59:59+01:00"
+"zone": "Costa - Menorca",
+"desc": "Olas de 3 m del norte, afectando al este de la zona.",
+"onset": "2026-12-29T06:00:00+01:00",
+"expires": "2026-12-29T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-29T22:00:00+01:00",
+"expires": "2026-12-29T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-29T22:00:00+01:00",
+"expires": "2026-12-29T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Valladolid",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-30T00:00:00+01:00",
+"expires": "2026-12-30T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Meseta de Zamora",
+"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
+"onset": "2026-12-30T00:00:00+01:00",
+"expires": "2026-12-30T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Vegas del Guadiana",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-30T00:00:00+01:00",
+"expires": "2026-12-30T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nieblas de nivel amarillo",
+"zone": "Tajo y Alagón",
+"desc": "Visibilidad: 200 m.",
+"onset": "2026-12-30T00:00:00+01:00",
+"expires": "2026-12-30T09:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - A Mariña",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T18:00:00+01:00",
-"expires": "2026-12-30T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral occidental asturiano",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7) en el litoral oriental. Mar combinada del noroeste de 4 a 5 m.",
 "onset": "2026-12-30T18:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 },
@@ -142,32 +94,48 @@
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Litoral cántabro",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T21:00:00+01:00",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de 4 a 5 m.",
+"onset": "2026-12-30T18:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral oriental asturiano",
-"desc": "Mar combinada del noroeste de 4 a 5 m.Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T21:00:00+01:00",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7) en el litoral oriental. Mar combinada del noroeste de 4 a 5 m.",
+"onset": "2026-12-30T18:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - A Mariña",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de 4 a 5 m.",
+"onset": "2026-12-30T18:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de 4 a 5 m.",
+"onset": "2026-12-30T18:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Gipuzkoa litoral",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T21:00:00+01:00",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de en torno a 4 m.",
+"onset": "2026-12-30T22:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Bizkaia litoral",
-"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
-"onset": "2026-12-30T21:00:00+01:00",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de en torno a 4 m.",
+"onset": "2026-12-30T22:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 }
 ]
