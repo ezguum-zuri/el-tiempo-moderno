@@ -1,15 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-28T01:22:16+00:00",
+"updated": "2026-12-28T08:50:48+00:00",
 "warnings": [
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m con ola máxima de 7 m.",
-"onset": "2026-12-27T10:00:00+01:00",
-"expires": "2026-12-28T08:59:59+01:00"
-},
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
@@ -17,54 +9,6 @@
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m afectando principalmente al este y nordeste de la zona.",
 "onset": "2026-12-27T17:00:00+01:00",
 "expires": "2026-12-28T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Ávila",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Palencia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Segovia",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-27T22:00:00+01:00",
-"expires": "2026-12-28T11:59:59+01:00"
 },
 {
 "level": 2,
