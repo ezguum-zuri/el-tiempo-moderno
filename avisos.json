@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-27T21:01:39+00:00",
+"updated": "2026-12-28T01:22:16+00:00",
 "warnings": [
 {
 "level": 3,
@@ -9,46 +9,6 @@
 "desc": "Viento del norte o noroeste de 60 a 80 km/h (fuerza 8 a 9) y olas de 4 a 5 m con ola máxima de 7 m.",
 "onset": "2026-12-27T10:00:00+01:00",
 "expires": "2026-12-28T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral norte de Castellón",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-27T06:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral sur de Tarragona",
-"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
-"onset": "2026-12-27T12:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T16:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2026-12-27T16:00:00+01:00",
-"expires": "2026-12-27T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -209,6 +169,62 @@
 "desc": "Visibilidad: 100 m.",
 "onset": "2026-12-29T00:00:00+01:00",
 "expires": "2026-12-29T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T18:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - A Mariña",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T18:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T18:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T21:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Mar combinada del noroeste de 4 a 5 m.Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T21:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T21:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinada del noroeste de 4 a 5 m. Viento de 50 a 61 km/h (Fuerza 7).",
+"onset": "2026-12-30T21:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
 }
 ]
 }
