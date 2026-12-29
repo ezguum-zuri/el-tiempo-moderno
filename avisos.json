@@ -1,7 +1,95 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-28T19:54:15+00:00",
+"updated": "2026-12-29T02:51:21+00:00",
 "warnings": [
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - A Mariña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Oeste de A Coruña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Suroeste de A Coruña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Rias Baixas",
+"desc": "Mar combinada del Noroeste de 5 a 7 m.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del Noroeste de 5 a 7 m.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
@@ -137,6 +225,22 @@
 "desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de en torno a 4 m.",
 "onset": "2026-12-30T22:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del Noroeste de 4 a 5 m.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Rias Baixas",
+"desc": "Mar combinada del Noroeste de 4 a 5 m.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T02:59:59+01:00"
 }
 ]
 }
