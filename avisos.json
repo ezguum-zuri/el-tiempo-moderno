@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-30T13:54:55+00:00",
+"updated": "2026-12-30T20:37:09+00:00",
 "warnings": [
 {
 "level": 3,
@@ -300,19 +300,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral norte de Tarragona",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-31T06:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral sur de Tarragona",
-"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
-"onset": "2026-12-31T06:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Cordillera Cantábrica de Burgos",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Acumulados por encima de 1200 metros. Los acumulados se esperan en el norte de la zona.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T18:59:59+01:00"
 },
 {
 "level": 2,
@@ -329,6 +321,46 @@
 "desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 900 metros. Las acumulaciones de aviso se esperan a partir de 900 - 1000 metros.",
 "onset": "2026-12-31T06:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral norte de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste. En el prelitoral de Barcelona, el aviso afecta al sur de la zona.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste. En el prelitoral de Barcelona, el aviso afecta al sur de la zona.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste. En el prelitoral de Barcelona, el aviso afecta al sur de la zona.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral de Barcelona",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste. En el prelitoral de Barcelona, el aviso afecta al sur de la zona.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -404,11 +436,35 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Noroeste de A Coruña",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2027-01-01T06:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "A Mariña",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2027-01-01T06:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Suroeste de A Coruña",
 "desc": "Mar combinada del noroeste de 4 a 5 metros.",
 "onset": "2027-01-01T09:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Lanzarote",
+"desc": "Mar combinada del norte de en torno a 4 m, principalmente en el norte.",
+"onset": "2027-01-01T12:00:00-00:00",
+"expires": "2027-01-01T23:59:59-00:00"
 },
 {
 "level": 2,
@@ -424,6 +480,38 @@
 "zone": "Costa - Ampurdán",
 "desc": "Viento del suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros. En el Ampurdán, afectando a la mitad sur.",
 "onset": "2027-01-01T16:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Interior de A Coruña",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-01T21:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Interior de Pontevedra",
+"desc": "Precipitación acumulada en 12 horas: 60 mm.",
+"onset": "2027-01-01T21:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Rias Baixas",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-01T21:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Miño de Pontevedra",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-01T21:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
 }
 ]
