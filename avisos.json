@@ -1,60 +1,12 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-30T05:42:20+00:00",
+"updated": "2026-12-30T13:54:55+00:00",
 "warnings": [
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Litoral oriental asturiano",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral cántabro",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral occidental asturiano",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), ocasionalmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Bizkaia litoral",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) disminuyendo a 50 a 61 km/h (fuerza 7).",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana y por la noche.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Suroeste de A Coruña",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana y por la noche.",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
 "onset": "2026-12-31T00:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
@@ -62,7 +14,31 @@
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Oeste de A Coruña",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana y por la noche.",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Suroeste de A Coruña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
 "onset": "2026-12-31T00:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
@@ -70,7 +46,31 @@
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - A Mariña",
-"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7) en el norte hasta la mañana y por la noche.",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Bizkaia litoral",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral cántabro",
+"desc": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
 "onset": "2026-12-31T00:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
@@ -93,16 +93,8 @@
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral oriental asturiano",
-"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral cántabro",
-"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"zone": "Costa - Oeste de A Coruña",
+"desc": "Viento del oeste o suroeste de 51 a 74 km/h (fuerza 7 u 8). Mar combinada del noroeste de 5 a 7 metros.",
 "onset": "2027-01-01T00:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
 },
@@ -110,7 +102,47 @@
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Litoral occidental asturiano",
-"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"desc": "Viento del oeste o suroeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - A Mariña",
+"desc": "Viento del oeste o suroeste de 51 a 74 km/h (fuerza 7 u 8). Mar combinada del noroeste de 5 a 7 metros.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Rias Baixas",
+"desc": "Mar combinada del noroeste de 5 a 6 metros mar adentro.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T02:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Viento del oeste o suroeste de 51 a 74 km/h (fuerza 7 u 8). Mar combinada del noroeste de 5 a 7 metros.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral cántabro",
+"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Litoral oriental asturiano",
+"desc": "Viento del oeste o suroeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
 "onset": "2027-01-01T00:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
 },
@@ -118,113 +150,33 @@
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Suroeste de A Coruña",
-"desc": "Mar combinada del noroeste de 4 a 5 metros cerca de la costa y de 5 a 6 metros mar adentro.",
+"desc": "Mar combinada del noroeste de 5 a 6 metros mar adentro.",
 "onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T13:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - A Mariña",
-"desc": "Viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 7 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Noroeste de A Coruña",
-"desc": "Viento del oeste de 62 a 74 km/h (fuerza 8). Mar combinada del noroeste de 5 a 7 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
+"expires": "2027-01-01T08:59:59+01:00"
 },
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
 "zone": "Costa - Bizkaia litoral",
-"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7) cerca de la costa y de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
 "onset": "2027-01-01T00:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
 },
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Oeste de A Coruña",
-"desc": "Mar combinada del noroeste de 4 a 5 metros cerca de la costa y de 5 a 6 metros mar adentro.",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del noroeste de 5 a 6 metros mar adentro.",
 "onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T13:59:59+01:00"
+"expires": "2027-01-01T02:59:59+01:00"
 },
 {
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Depresión central de Lleida",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-29T22:00:00+01:00",
-"expires": "2026-12-30T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Sur de Huesca",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-29T22:00:00+01:00",
-"expires": "2026-12-30T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Valladolid",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-29T22:00:00+01:00",
-"expires": "2026-12-30T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta de Zamora",
-"desc": "Visibilidad: 100 m. Pueden ser engelantes.",
-"onset": "2026-12-29T22:00:00+01:00",
-"expires": "2026-12-30T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de temperaturas mínimas de nivel amarillo",
-"zone": "Sanabria",
-"desc": "Temperatura mínima: -6 ºC.",
-"onset": "2026-12-30T00:00:00+01:00",
-"expires": "2026-12-30T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Tajo y Alagón",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-30T00:00:00+01:00",
-"expires": "2026-12-30T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Meseta cacereña",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-30T00:00:00+01:00",
-"expires": "2026-12-30T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nieblas de nivel amarillo",
-"zone": "Vegas del Guadiana",
-"desc": "Visibilidad: 200 m.",
-"onset": "2026-12-30T00:00:00+01:00",
-"expires": "2026-12-30T09:59:59+01:00"
+"level": 3,
+"title": "Aviso de costeros de nivel naranja",
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Viento del oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) mar adentro. Mar combinada del noroeste de 5 a 7 metros.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -277,34 +229,18 @@
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de en torno a 4 m.",
-"onset": "2026-12-30T22:00:00+01:00",
-"expires": "2026-12-30T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Bizkaia litoral",
-"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste de en torno a 4 m.",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste aumentando a 4 m.",
 "onset": "2026-12-30T22:00:00+01:00",
 "expires": "2026-12-30T23:59:59+01:00"
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral cántabro",
-"desc": "Rachas máximas: 90 km/h. Viento del oeste.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T07:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Miño de Pontevedra",
-"desc": "Mar combinada del Noroeste de 4 a 5 m.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T02:59:59+01:00"
+"zone": "Costa - Gipuzkoa litoral",
+"desc": "Viento del Oeste 50 a 61 km/h (fuerza 7). Mar combinada del noroeste aumentando a 4 m.",
+"onset": "2026-12-30T22:00:00+01:00",
+"expires": "2026-12-30T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -316,9 +252,73 @@
 },
 {
 "level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Miño de Pontevedra",
+"desc": "Mar combinada del Noroeste de 4 a 5 m.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral cántabro",
+"desc": "Rachas máximas: 90 km/h. Viento del oeste.",
+"onset": "2026-12-31T00:00:00+01:00",
+"expires": "2026-12-31T07:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Cordillera Cantábrica de León",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Acumulados por encima de 1200 metros. Los acumulados se esperan en el norte de la zona.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T18:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Suroccidental asturiana",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1100 - 1200 metros.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T18:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Cordillera y Picos de Europa",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1100 - 1200 metros.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T18:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Montaña de Lugo",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1100 - 1200 metros.",
+"onset": "2026-12-31T03:00:00+01:00",
+"expires": "2026-12-31T18:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral norte de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 70 km/h. Viento del noroeste.",
+"onset": "2026-12-31T06:00:00+01:00",
+"expires": "2026-12-31T17:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
 "zone": "Pirineo oscense",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m. Se alcanzarán en el oeste de la zona de aviso.",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones de aviso se esperan a partir de los 1000-1100 m y afectarán especialmente a la mitad oeste de la zona. El aviso continuará al día siguiente.",
 "onset": "2026-12-31T06:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
@@ -326,48 +326,8 @@
 "level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
 "zone": "Pirineo navarro",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 900 metros. Las acumulaciones de aviso se esperan a partir de 1000 - 1100 metros.",
+"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 900 metros. Las acumulaciones de aviso se esperan a partir de 900 - 1000 metros.",
 "onset": "2026-12-31T06:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Suroccidental asturiana",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1200 metros.",
-"onset": "2026-12-31T07:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera Cantábrica de León",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Acumulados por encima de 1200 metros. Los acumulados se esperan en el norte de la zona.",
-"onset": "2026-12-31T07:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Montaña de Lugo",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1200 metros.",
-"onset": "2026-12-31T07:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Cordillera y Picos de Europa",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 1000 metros. Las acumulaciones de aviso se alcanzarán a partir de 1200 metros.",
-"onset": "2026-12-31T07:00:00+01:00",
-"expires": "2026-12-31T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Litoral norte de Tarragona",
-"desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
-"onset": "2026-12-31T12:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
 {
@@ -382,8 +342,16 @@
 "level": 2,
 "title": "Aviso de nevadas de nivel amarillo",
 "zone": "Valle de Arán",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m.",
-"onset": "2026-12-31T16:00:00+01:00",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Las acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso continuará al día siguiente.",
+"onset": "2026-12-31T12:00:00+01:00",
+"expires": "2026-12-31T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral norte de Tarragona",
+"desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
+"onset": "2026-12-31T12:00:00+01:00",
 "expires": "2026-12-31T23:59:59+01:00"
 },
 {
@@ -393,6 +361,22 @@
 "desc": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
 "onset": "2027-01-01T00:00:00+01:00",
 "expires": "2027-01-01T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Valle de Arán",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones de aviso se esperan a partir de los 1000-1100 m. El aviso es una continuación del día anterior.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones de aviso se esperan a partir de los 1000-1100 m y afectarán especialmente a la mitad oeste de la zona. El aviso es una continuación del día anterior.",
+"onset": "2027-01-01T00:00:00+01:00",
+"expires": "2027-01-01T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -407,22 +391,38 @@
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Rias Baixas",
 "desc": "Mar combinada del noroeste de 4 a 5 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T13:59:59+01:00"
+"onset": "2027-01-01T03:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Miño de Pontevedra",
 "desc": "Mar combinada del noroeste de 4 a 5 metros.",
-"onset": "2027-01-01T00:00:00+01:00",
-"expires": "2027-01-01T13:59:59+01:00"
+"onset": "2027-01-01T03:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Suroeste de A Coruña",
+"desc": "Mar combinada del noroeste de 4 a 5 metros.",
+"onset": "2027-01-01T09:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
 },
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Litoral sur de Girona",
-"desc": "Viento del suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"desc": "Viento del suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros. En el Ampurdán, afectando a la mitad sur.",
+"onset": "2027-01-01T16:00:00+01:00",
+"expires": "2027-01-01T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros. En el Ampurdán, afectando a la mitad sur.",
 "onset": "2027-01-01T16:00:00+01:00",
 "expires": "2027-01-01T23:59:59+01:00"
 }
