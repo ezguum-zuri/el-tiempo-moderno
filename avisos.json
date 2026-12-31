@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-31T01:19:59+00:00",
+"updated": "2026-12-31T08:10:21+00:00",
 "warnings": [
 {
 "level": 3,
@@ -241,30 +241,6 @@
 "desc": "Mar combinada del noroeste de 5 a 6 metros.",
 "onset": "2027-01-02T00:00:00+01:00",
 "expires": "2027-01-02T08:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Rias Baixas",
-"desc": "Mar combinada del Noroeste de 4 a 5 m.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T02:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Miño de Pontevedra",
-"desc": "Mar combinada del Noroeste de 4 a 5 m.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T02:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral cántabro",
-"desc": "Rachas máximas: 90 km/h. Viento del oeste.",
-"onset": "2026-12-31T00:00:00+01:00",
-"expires": "2026-12-31T07:59:59+01:00"
 },
 {
 "level": 2,
