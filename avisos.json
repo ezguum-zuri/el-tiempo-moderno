@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2027-01-01T10:50:34+00:00",
+"updated": "2027-01-01T18:47:33+00:00",
 "warnings": [
 {
 "level": 3,
@@ -133,6 +133,30 @@
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
+"zone": "Litoral norte de Valencia",
+"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T17:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
+"zone": "Interior sur de Valencia",
+"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T17:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
+"zone": "Litoral sur de Valencia",
+"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T17:59:59+01:00"
+},
+{
+"level": 3,
+"title": "Aviso de vientos de nivel naranja",
 "zone": "Litoral norte de Alicante",
 "desc": "Rachas máximas: 90 km/h. Viento de componente oeste.",
 "onset": "2027-01-02T04:00:00+01:00",
@@ -157,34 +181,10 @@
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
-"zone": "Litoral norte de Valencia",
-"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Interior sur de Valencia",
-"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
 "zone": "Valle del Almanzora y Los Vélez",
 "desc": "Rachas máximas: 90 km/h. Vientos de componente oste.",
 "onset": "2027-01-02T06:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de vientos de nivel naranja",
-"zone": "Litoral sur de Valencia",
-"desc": "Rachas máximas: 90 km/h. Viento del oeste. El umbral naranja se alcanzará preferentemente en el prelitoral e interior.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
 },
 {
 "level": 3,
@@ -205,15 +205,15 @@
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
-"zone": "Prelitoral sur de Tarragona",
+"zone": "Interior norte de Castellón",
 "desc": "Rachas máximas: 100 km/h. Viento del noroeste.",
-"onset": "2027-01-02T12:00:00+01:00",
+"onset": "2027-01-02T10:00:00+01:00",
 "expires": "2027-01-02T17:59:59+01:00"
 },
 {
 "level": 3,
 "title": "Aviso de vientos de nivel naranja",
-"zone": "Interior norte de Castellón",
+"zone": "Prelitoral sur de Tarragona",
 "desc": "Rachas máximas: 100 km/h. Viento del noroeste.",
 "onset": "2027-01-02T12:00:00+01:00",
 "expires": "2027-01-02T17:59:59+01:00"
@@ -241,22 +241,6 @@
 "desc": "Viento del norte y noroeste de 60 a 70 km/h (fuerza 8) y olas de 3 a 4 metros.",
 "onset": "2027-01-03T00:00:00+01:00",
 "expires": "2027-01-03T01:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Miño de Pontevedra",
-"desc": "Mar combinada del noroeste de 4 a 5 metros.",
-"onset": "2027-01-01T08:00:00+01:00",
-"expires": "2027-01-01T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Rias Baixas",
-"desc": "Mar combinada del noroeste de 4 a 5 metros.",
-"onset": "2027-01-01T08:00:00+01:00",
-"expires": "2027-01-01T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -297,14 +281,6 @@
 "desc": "Rachas máximas: 80 km/h. Viento del suroeste.",
 "onset": "2027-01-01T10:00:00+01:00",
 "expires": "2027-01-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones se esperan a partir de los 1000-1100 m y afectarán especialmente a la mitad oeste de la zona.",
-"onset": "2027-01-01T11:00:00+01:00",
-"expires": "2027-01-01T17:59:59+01:00"
 },
 {
 "level": 2,
@@ -412,11 +388,27 @@
 },
 {
 "level": 2,
+"title": "Aviso de nevadas de nivel amarillo",
+"zone": "Pirineo oscense",
+"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones se esperan a partir de los 1000-1100 m y afectarán especialmente a la mitad oeste de la zona.",
+"onset": "2027-01-01T17:00:00+01:00",
+"expires": "2027-01-01T19:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ibiza y Formentera",
 "desc": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 metros.",
 "onset": "2027-01-01T18:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Meseta de Burgos",
+"desc": "Rachas máximas: 70 km/h. Viento del suroeste.",
+"onset": "2027-01-01T18:00:00+01:00",
+"expires": "2027-01-02T11:59:59+01:00"
 },
 {
 "level": 2,
@@ -733,14 +725,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior norte de Castellón",
-"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
-"onset": "2027-01-02T00:00:00+01:00",
-"expires": "2027-01-02T11:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Interior norte de Valencia",
 "desc": "Rachas máximas: 80 km/h. Viento del oeste.",
 "onset": "2027-01-02T00:00:00+01:00",
@@ -773,22 +757,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral norte de Valencia",
-"desc": "Rachas máximas: 80 km/h. Viento del oeste.",
-"onset": "2027-01-02T00:00:00+01:00",
-"expires": "2027-01-02T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior sur de Valencia",
-"desc": "Rachas máximas: 80 km/h. Viento del oeste.",
-"onset": "2027-01-02T00:00:00+01:00",
-"expires": "2027-01-02T05:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Valle del Almanzora y Los Vélez",
 "desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
 "onset": "2027-01-02T00:00:00+01:00",
@@ -800,7 +768,87 @@
 "zone": "Litoral sur de Valencia",
 "desc": "Rachas máximas: 80 km/h. Viento del oeste.",
 "onset": "2027-01-02T00:00:00+01:00",
-"expires": "2027-01-02T05:59:59+01:00"
+"expires": "2027-01-02T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral sur de Girona",
+"desc": "Rachas máximas: 70 km/h. Viento del oeste. Aviso de baja probabilidad.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Valencia",
+"desc": "Rachas máximas: 80 km/h. Viento del oeste.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T09:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral de Girona",
+"desc": "Rachas máximas: 70 km/h. Viento del oeste. Aviso de baja probabilidad.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior sur de Valencia",
+"desc": "Rachas máximas: 80 km/h. Viento del oeste.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral de Barcelona",
+"desc": "Rachas máximas: 70 km/h. Viento del oeste, con tendencia a girar a noroeste por la tarde.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Rioja alavesa",
+"desc": "Rachas máximas: 70 km/h. Viento del suroeste.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral de Barcelona",
+"desc": "Rachas máximas: 70 km/h. Viento del oeste, con tendencia a girar a noroeste por la tarde.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Ibérica de Soria",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Ibérica de Burgos",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-02T00:00:00+01:00",
+"expires": "2027-01-02T14:59:59+01:00"
 },
 {
 "level": 2,
@@ -876,9 +924,113 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Poniente y Almería Capital",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Levante almeriense",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Costa granadina",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Cazorla y Segura",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Melilla",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Altiplano de Murcia",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Noroeste de Murcia",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Guadix y Baza",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Guadalentín, Lorca y Águilas",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nevada y Alpujarras",
+"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Vega del Segura",
+"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
+"onset": "2027-01-02T03:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Melilla",
 "desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
+"onset": "2027-01-02T04:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Axarquía",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7).",
 "onset": "2027-01-02T04:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
 },
@@ -917,14 +1069,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Prelitoral de Barcelona",
-"desc": "Rachas máximas: 70 km/h. Viento del oeste por la mañana, con tendencia a girar a noroeste por la tarde.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Ribera del Ebro de Zaragoza",
 "desc": "Rachas máximas: 70 km/h. Viento del oeste.",
 "onset": "2027-01-02T06:00:00+01:00",
@@ -937,54 +1081,6 @@
 "desc": "Rachas máximas: 70 km/h. Viento del oeste.",
 "onset": "2027-01-02T06:00:00+01:00",
 "expires": "2027-01-02T14:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Litoral de Barcelona",
-"desc": "Rachas máximas: 70 km/h. Viento del oeste por la mañana, con tendencia a girar a noroeste por la tarde.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Vega del Segura",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Altiplano de Murcia",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Noroeste de Murcia",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Valle del Guadalentín, Lorca y Águilas",
-"desc": "Viento del oeste con intervalos de 50 a 60 km/h (fuerza 7).",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Valle del Guadalentín, Lorca y Águilas",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -1004,67 +1100,11 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Nacimiento y Campo de Tabernas",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Poniente y Almería Capital",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Costa granadina",
 "desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 metros.",
 "onset": "2027-01-02T06:00:00+01:00",
 "expires": "2027-01-02T09:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Levante almeriense",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Costa granadina",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Guadix y Baza",
-"desc": "Rachas máximas: 70 km/h. Vientos de componente oste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Nevada y Alpujarras",
-"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Melilla",
-"desc": "Rachas máximas: 70 km/h. Viento de componente oeste.",
-"onset": "2027-01-02T06:00:00+01:00",
-"expires": "2027-01-02T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -1079,6 +1119,22 @@
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Alcaraz y Segura",
 "desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2027-01-02T06:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Campo de Cartagena y Mazarrón",
+"desc": "Viento del oeste con intervalos de 50 a 60 km/h (fuerza 7).",
+"onset": "2027-01-02T06:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Valle del Guadalentín, Lorca y Águilas",
+"desc": "Viento del oeste con intervalos de 50 a 60 km/h (fuerza 7).",
 "onset": "2027-01-02T06:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
 },
@@ -1167,6 +1223,14 @@
 "title": "Aviso de lluvias de nivel amarillo",
 "zone": "Sierra de Madrid",
 "desc": "Precipitación acumulada en 12 horas: 40 mm. Estos acumulados se esperan principalmente en zonas altas. Las precipitaciones pueden producir deshielos.",
+"onset": "2027-01-02T10:00:00+01:00",
+"expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Litoral norte de Tarragona",
+"desc": "Rachas máximas: 70 km/h.",
 "onset": "2027-01-02T10:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
 },
@@ -1484,14 +1548,6 @@
 },
 {
 "level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Alcaraz y Segura",
-"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
-"onset": "2027-01-03T00:00:00+01:00",
-"expires": "2027-01-03T05:59:59+01:00"
-},
-{
-"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Menorca",
 "desc": "Olas de 3 a 4 m del norte con intervalos de viento del norte de 40 a 60 km/h (fuerza 6 a 7).",
@@ -1588,6 +1644,14 @@
 },
 {
 "level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Alcaraz y Segura",
+"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ampurdán",
 "desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con rachas de 80 a 90 km/h y olas de 2 a 4 m.",
@@ -1676,6 +1740,86 @@
 },
 {
 "level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Montaña de Ourense",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Liébana",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Afectará especialmente al entorno de Tresviso.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Interior de A Coruña",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Cordillera y Picos de Europa",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Podrían ir acompañadas de deshielo.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Suroccidental asturiana",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Podrían ir acompañadas de deshielo.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Noroeste de A Coruña",
+"desc": "Viento del Oeste de 50 a 61 km/h (Fuerza 7).",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T20:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Montaña de Lugo",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Interior de Pontevedra",
+"desc": "Precipitación acumulada en 12 horas: 40 mm.",
+"onset": "2027-01-03T12:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral occidental asturiano",
+"desc": "Viento del Oeste de 50 a 61 km/h (Fuerza 7).",
+"onset": "2027-01-03T18:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - A Mariña",
+"desc": "Viento del Oeste de 50 a 61 km/h (Fuerza 7).",
+"onset": "2027-01-03T18:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Valle del Almanzora y Los Vélez",
 "desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
@@ -1686,6 +1830,14 @@
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
 "zone": "Noroeste de Murcia",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T21:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
 "desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
 "onset": "2027-01-03T21:00:00+01:00",
 "expires": "2027-01-03T23:59:59+01:00"
