@@ -1,6 +1,6 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2026-12-31T22:13:09+00:00",
+"updated": "2027-01-01T02:53:45+00:00",
 "warnings": [
 {
 "level": 3,
@@ -209,14 +209,6 @@
 "desc": "Rachas máximas: 100 km/h. Viento del noroeste.",
 "onset": "2027-01-02T12:00:00+01:00",
 "expires": "2027-01-02T17:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Pirineo navarro",
-"desc": "Acumulación de nieve en 24 horas: 5 cm. Cota de nieve en torno a 900 metros. Las acumulaciones de aviso se esperan a partir de 900 - 1000 metros.",
-"onset": "2026-12-31T06:00:00+01:00",
-"expires": "2026-12-31T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -1417,6 +1409,158 @@
 "desc": "Viento del norte de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
 "onset": "2027-01-02T20:00:00+01:00",
 "expires": "2027-01-02T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Almanzora y Los Vélez",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nevada y Alpujarras",
+"desc": "Rachas máximas: 80 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Poniente y Almería Capital",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Costa granadina",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Costa granadina",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 a 4 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ibiza y Formentera",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sur de Mallorca",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Sierra Tramontana",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T17:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Alcaraz y Segura",
+"desc": "Rachas máximas: 80 km/h. Viento de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T05:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Girona",
+"desc": "Viento del norte de 40 a 55 km/h (fuerza 6 a 7) y olas de 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Litoral sur de Tarragona",
+"desc": "Viento del noroeste de 50 a 60 km/h (fuerza 7) ocasionalmente con rachas de 80 a 90 km/h y olas de 2 a 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Noroeste de Murcia",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Prelitoral sur de Tarragona",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Menorca",
+"desc": "Olas de 3 a 4 m del norte con intervalos de viento del norte de 40 a 60 km/h (fuerza 6 a 7).",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Melilla",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T08:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) con rachas de 80 a 90 km/h y olas de 2 a 4 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T19:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Interior norte de Castellón",
+"desc": "Rachas máximas: 80 km/h. Viento del noroeste.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Melilla",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 m.",
+"onset": "2027-01-03T00:00:00+01:00",
+"expires": "2027-01-03T11:59:59+01:00"
 }
 ]
 }
