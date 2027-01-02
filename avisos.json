@@ -1,31 +1,7 @@
 {
 "source": "AEMET vía MeteoAlarm",
-"updated": "2027-01-01T18:47:33+00:00",
+"updated": "2027-01-02T00:31:41+00:00",
 "warnings": [
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Gipuzkoa litoral",
-"desc": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-"onset": "2026-12-31T11:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Litoral cántabro",
-"desc": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1, viento del oeste de 62 a 74 km/h (fuerza 8).",
-"onset": "2026-12-31T11:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 3,
-"title": "Aviso de costeros de nivel naranja",
-"zone": "Costa - Bizkaia litoral",
-"desc": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-"onset": "2026-12-31T11:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
 {
 "level": 3,
 "title": "Aviso de costeros de nivel naranja",
@@ -245,14 +221,6 @@
 {
 "level": 2,
 "title": "Aviso de vientos de nivel amarillo",
-"zone": "Cuenca del Nervión",
-"desc": "Rachas máximas: 70 km/h. Viento del suroreste.",
-"onset": "2027-01-01T09:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
 "zone": "Norte de Burgos",
 "desc": "Rachas máximas: 70 km/h. Viento del suroeste.",
 "onset": "2027-01-01T10:00:00+01:00",
@@ -373,30 +341,6 @@
 {
 "level": 2,
 "title": "Aviso de costeros de nivel amarillo",
-"zone": "Costa - Ampurdán",
-"desc": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros, afectando a la mitad sur.",
-"onset": "2027-01-01T15:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de vientos de nivel amarillo",
-"zone": "Interior sur de Valencia",
-"desc": "Rachas máximas: 70 km/h. Viento del oeste.",
-"onset": "2027-01-01T15:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de nevadas de nivel amarillo",
-"zone": "Pirineo oscense",
-"desc": "Acumulación de nieve en 24 horas: 10 cm. Cota de nieve en torno de los 900 m. Estas acumulaciones se esperan a partir de los 1000-1100 m y afectarán especialmente a la mitad oeste de la zona.",
-"onset": "2027-01-01T17:00:00+01:00",
-"expires": "2027-01-01T19:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de costeros de nivel amarillo",
 "zone": "Costa - Ibiza y Formentera",
 "desc": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 metros.",
 "onset": "2027-01-01T18:00:00+01:00",
@@ -429,14 +373,6 @@
 {
 "level": 2,
 "title": "Aviso de lluvias de nivel amarillo",
-"zone": "Interior de A Coruña",
-"desc": "Precipitación acumulada en 12 horas: 60 mm.",
-"onset": "2027-01-01T21:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
 "zone": "Suroeste de A Coruña",
 "desc": "Precipitación acumulada en 12 horas: 40 mm.",
 "onset": "2027-01-01T21:00:00+01:00",
@@ -465,14 +401,6 @@
 "desc": "Precipitación acumulada en 12 horas: 60 mm. En el noroeste de Coruña afectará principalmente a la parte septentrional, pudiendo alcanzarse acumulados de hasta 100 litros durante todo el episodio.",
 "onset": "2027-01-01T21:00:00+01:00",
 "expires": "2027-01-02T14:59:59+01:00"
-},
-{
-"level": 2,
-"title": "Aviso de lluvias de nivel amarillo",
-"zone": "Interior de Pontevedra",
-"desc": "Precipitación acumulada en 12 horas: 60 mm.",
-"onset": "2027-01-01T21:00:00+01:00",
-"expires": "2027-01-01T23:59:59+01:00"
 },
 {
 "level": 2,
@@ -1841,6 +1769,78 @@
 "desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
 "onset": "2027-01-03T21:00:00+01:00",
 "expires": "2027-01-03T23:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Nacimiento y Campo de Tabernas",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Costa granadina",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Melilla",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T14:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Melilla",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Poniente y Almería Capital",
+"desc": "Viento del oeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Cordillera y Picos de Europa",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Podrían ir acompañadas de deshielo. Este aviso es continuación del día anterior.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de vientos de nivel amarillo",
+"zone": "Valle del Almanzora y Los Vélez",
+"desc": "Rachas máximas: 70 km/h. Vientos de componente oeste.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T11:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de lluvias de nivel amarillo",
+"zone": "Liébana",
+"desc": "Precipitación acumulada en 12 horas: 40 mm. Afectará especialmente al entorno de Tresviso. Este aviso es continuación del día anterior.",
+"onset": "2027-01-04T00:00:00+01:00",
+"expires": "2027-01-04T02:59:59+01:00"
+},
+{
+"level": 2,
+"title": "Aviso de costeros de nivel amarillo",
+"zone": "Costa - Ampurdán",
+"desc": "Viento del norte y noroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
+"onset": "2027-01-04T12:00:00+01:00",
+"expires": "2027-01-04T23:59:59+01:00"
 }
 ]
 }
